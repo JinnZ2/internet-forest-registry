@@ -14,6 +14,7 @@ This repo is for a faceted registry of Internet and infrastructure pieces. Each 
 | `REVIEWS/.../PROVENANCE.md`, `CLAIM_CHECK.md` | Provenance record, and a check of the review's claims against the source | Perplexity Computer |
 | `READING_NOTES.md` | Dated notes on places where a reader's summary differs from the source | Perplexity Computer |
 | `PREREG/` | Pre-registered checks PR-1 to PR-6, frozen by hash and not yet run | Perplexity Computer |
+| `ADDENDUM.md` | Open work list: preservation, compression and reversibility of legacy pieces, plus Study Aperture tools that apply | Requested by the user; written by Perplexity Computer |
 | `CORRECTIONS/` | Dated notes beside the original claims. Originals are never overwritten | Perplexity Computer |
 
 `HASHES.sha256` pins the three files kept exactly as received and the six filed pre-registrations. CI runs `sha256sum -c HASHES.sha256` and fails if any of them changes.
