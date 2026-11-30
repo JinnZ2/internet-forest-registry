@@ -1,0 +1,438 @@
+{
+ "K": {
+  "K1": true,
+  "K2": true,
+  "K3": true,
+  "K4": true,
+  "K5": true,
+  "K6": true,
+  "K7": true,
+  "K8": true
+ },
+ "all_K_hold": true,
+ "code_commit": "a8564d23f9783c75f52ce4e17807b3e35ef2cd21",
+ "controls": {
+  "C-flip": {
+   "WRONG": 150
+  },
+  "C-oracle": {
+   "EXACT": 150
+  }
+ },
+ "controls_ok": true,
+ "minimal_record": {
+  "M0": "nothing beyond A, R, C",
+  "M1": "counts",
+  "M2": "last 4 events",
+  "M3_2": "last 2 events",
+  "M3_4": "last 4 events"
+ },
+ "spec": "PREREG/PR-8.md",
+ "table": {
+  "M0": {
+   "full": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "multiset": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "none_default": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "none_default_obs": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30,
+    "wrong_silent": 0,
+    "wrong_visible": 0
+   },
+   "none_set": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "shuffled": {
+    "AMBIGUOUS": 0,
+    "EXACT": 600,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 600
+   },
+   "state": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_1": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_2": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_4": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_8": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   }
+  },
+  "M1": {
+   "full": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "multiset": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "none_default": {
+    "AMBIGUOUS": 0,
+    "EXACT": 9,
+    "WRONG": 21,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "none_default_obs": {
+    "AMBIGUOUS": 0,
+    "EXACT": 9,
+    "WRONG": 21,
+    "mean_candidates": 1.0,
+    "n": 30,
+    "wrong_silent": 5,
+    "wrong_visible": 16
+   },
+   "none_set": {
+    "AMBIGUOUS": 24,
+    "EXACT": 6,
+    "WRONG": 0,
+    "mean_candidates": 1.8,
+    "n": 30
+   },
+   "shuffled": {
+    "AMBIGUOUS": 0,
+    "EXACT": 600,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 600
+   },
+   "state": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_1": {
+    "AMBIGUOUS": 24,
+    "EXACT": 6,
+    "WRONG": 0,
+    "mean_candidates": 1.8,
+    "n": 30
+   },
+   "trunc_2": {
+    "AMBIGUOUS": 24,
+    "EXACT": 6,
+    "WRONG": 0,
+    "mean_candidates": 1.8,
+    "n": 30
+   },
+   "trunc_4": {
+    "AMBIGUOUS": 22,
+    "EXACT": 8,
+    "WRONG": 0,
+    "mean_candidates": 1.733,
+    "n": 30
+   },
+   "trunc_8": {
+    "AMBIGUOUS": 11,
+    "EXACT": 19,
+    "WRONG": 0,
+    "mean_candidates": 1.367,
+    "n": 30
+   }
+  },
+  "M2": {
+   "full": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "multiset": {
+    "AMBIGUOUS": 23,
+    "EXACT": 7,
+    "WRONG": 0,
+    "mean_candidates": 1.767,
+    "n": 30
+   },
+   "none_default": {
+    "AMBIGUOUS": 0,
+    "EXACT": 19,
+    "WRONG": 11,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "none_default_obs": {
+    "AMBIGUOUS": 0,
+    "EXACT": 19,
+    "WRONG": 11,
+    "mean_candidates": 1.0,
+    "n": 30,
+    "wrong_silent": 6,
+    "wrong_visible": 5
+   },
+   "none_set": {
+    "AMBIGUOUS": 23,
+    "EXACT": 7,
+    "WRONG": 0,
+    "mean_candidates": 1.767,
+    "n": 30
+   },
+   "shuffled": {
+    "AMBIGUOUS": 0,
+    "EXACT": 375,
+    "WRONG": 225,
+    "mean_candidates": 1.0,
+    "n": 600
+   },
+   "state": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_1": {
+    "AMBIGUOUS": 8,
+    "EXACT": 22,
+    "WRONG": 0,
+    "mean_candidates": 1.267,
+    "n": 30
+   },
+   "trunc_2": {
+    "AMBIGUOUS": 2,
+    "EXACT": 28,
+    "WRONG": 0,
+    "mean_candidates": 1.067,
+    "n": 30
+   },
+   "trunc_4": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_8": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   }
+  },
+  "M3_2": {
+   "full": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "multiset": {
+    "AMBIGUOUS": 21,
+    "EXACT": 9,
+    "WRONG": 0,
+    "mean_candidates": 5.2,
+    "n": 30
+   },
+   "none_default": {
+    "AMBIGUOUS": 0,
+    "EXACT": 10,
+    "WRONG": 20,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "none_default_obs": {
+    "AMBIGUOUS": 0,
+    "EXACT": 10,
+    "WRONG": 20,
+    "mean_candidates": 1.0,
+    "n": 30,
+    "wrong_silent": 13,
+    "wrong_visible": 7
+   },
+   "none_set": {
+    "AMBIGUOUS": 21,
+    "EXACT": 9,
+    "WRONG": 0,
+    "mean_candidates": 6.7,
+    "n": 30
+   },
+   "shuffled": {
+    "AMBIGUOUS": 0,
+    "EXACT": 258,
+    "WRONG": 342,
+    "mean_candidates": 1.0,
+    "n": 600
+   },
+   "state": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_1": {
+    "AMBIGUOUS": 21,
+    "EXACT": 9,
+    "WRONG": 0,
+    "mean_candidates": 2.967,
+    "n": 30
+   },
+   "trunc_2": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_4": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_8": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   }
+  },
+  "M3_4": {
+   "full": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "multiset": {
+    "AMBIGUOUS": 16,
+    "EXACT": 14,
+    "WRONG": 0,
+    "mean_candidates": 8.967,
+    "n": 30
+   },
+   "none_default": {
+    "AMBIGUOUS": 0,
+    "EXACT": 15,
+    "WRONG": 15,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "none_default_obs": {
+    "AMBIGUOUS": 0,
+    "EXACT": 15,
+    "WRONG": 15,
+    "mean_candidates": 1.0,
+    "n": 30,
+    "wrong_silent": 10,
+    "wrong_visible": 5
+   },
+   "none_set": {
+    "AMBIGUOUS": 16,
+    "EXACT": 14,
+    "WRONG": 0,
+    "mean_candidates": 9.0,
+    "n": 30
+   },
+   "shuffled": {
+    "AMBIGUOUS": 0,
+    "EXACT": 302,
+    "WRONG": 298,
+    "mean_candidates": 1.0,
+    "n": 600
+   },
+   "state": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_1": {
+    "AMBIGUOUS": 16,
+    "EXACT": 14,
+    "WRONG": 0,
+    "mean_candidates": 8.367,
+    "n": 30
+   },
+   "trunc_2": {
+    "AMBIGUOUS": 16,
+    "EXACT": 14,
+    "WRONG": 0,
+    "mean_candidates": 5.4,
+    "n": 30
+   },
+   "trunc_4": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   },
+   "trunc_8": {
+    "AMBIGUOUS": 0,
+    "EXACT": 30,
+    "WRONG": 0,
+    "mean_candidates": 1.0,
+    "n": 30
+   }
+  }
+ }
+}

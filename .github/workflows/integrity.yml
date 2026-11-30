@@ -24,3 +24,5 @@ jobs:
           python -m ifr.fixtures.gen_rare_edges --out /tmp/regen
           diff -r fixtures/forest_rare_edges /tmp/regen/forest_rare_edges
           diff -r fixtures/forest_rare_edges_vestigial /tmp/regen/forest_rare_edges_vestigial
+          python -m ifr.fixtures.gen_history --out /tmp/regen
+          diff -r fixtures/history_dependence /tmp/regen/history_dependence

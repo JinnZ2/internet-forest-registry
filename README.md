@@ -19,8 +19,8 @@ This repo is for a faceted registry of Internet and infrastructure pieces. Each 
 | `PREREG/` | Pre-registered checks PR-1 to PR-6, frozen by hash and not yet run | Perplexity Computer |
 | `ADDENDUM.md` | Open work list: preservation, compression and reversibility of legacy pieces, plus Study Aperture tools that apply | Requested by the user; written by Perplexity Computer |
 | `ifr/`, `tests/` | PR-1/PR-2 fixture generator, flow analyzer (cannot read ground truth), analytical expectations, PR-1 implementation check. Python ≥ 3.12, stdlib only | Perplexity Computer |
-| `fixtures/` | Generated fixtures `forest_rare_edges` (PR-1) and `forest_rare_edges_vestigial` (PR-2), seeds 0–29 | Generated |
-| `RESULTS/` | `PR-1_impl-check_2026-11-30/`: implementation check PASS (amended), controls caught | Perplexity Computer |
+| `fixtures/` | Generated fixtures `forest_rare_edges` (PR-1), `forest_rare_edges_vestigial` (PR-2) and `history_dependence` (PR-8), seeds 0–29 | Generated |
+| `RESULTS/` | `PR-1_impl-check_2026-11-30/`: implementation check PASS (amended), controls caught. `PR-8_history_2026-11-30/`: K1–K8 hold, controls pass | Perplexity Computer |
 | `CORRECTIONS/` | Dated notes beside the original claims. Originals are never overwritten | Perplexity Computer |
 
 `HASHES.sha256` pins the files kept exactly as received (five as of the GPT-02 intake) and the six filed pre-registrations. CI runs `sha256sum -c HASHES.sha256` and fails if any of them changes.
