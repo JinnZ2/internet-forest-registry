@@ -1,0 +1,10 @@
+name: integrity
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  hashes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sha256sum -c HASHES.sha256
