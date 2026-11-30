@@ -8,3 +8,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sha256sum -c HASHES.sha256
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -t . -v
+      - name: Fixtures regenerate byte-identically
+        run: |
+          python -m ifr.fixtures.gen_rare_edges --out /tmp/regen
+          diff -r fixtures/forest_rare_edges /tmp/regen/forest_rare_edges
+          diff -r fixtures/forest_rare_edges_vestigial /tmp/regen/forest_rare_edges_vestigial
