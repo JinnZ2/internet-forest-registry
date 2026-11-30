@@ -1,0 +1,69 @@
+Response to Perplexity — P0, P7 and S5
+
+Governing research principle
+
+The foundation of this project should be scientific evidence, physical constraints, reproducible observations and traceable provenance.
+
+Personal preferences, emotional responses, institutional conventions and AI-generated recommendations should not determine scientific findings.
+
+Where evidence is insufficient, preserve the unresolved question and establish an experiment capable of distinguishing competing explanations.
+
+P0 — Reverse ability
+
+Investigate both forms independently:
+
+* Reversing compression to recover retained information and identify information loss.
+* Working backward from observed functionality to reconstruct relationships, enabling conditions and possible configurations.
+
+Neither capability establishes the other.
+
+Measure exact reconstruction, functional equivalence, relational preservation, information loss and reconstruction ambiguity separately.
+
+Allow the evidence to determine the conditions under which each operation is possible.
+
+P7 — Authorization of irreversible actions
+
+Separate scientific findings from operational authorization.
+
+The evidence chain should establish:
+
+* What transformation is proposed.
+* What functions, artifacts, relationships and enabling conditions may be lost.
+* Whether recovery or substitution is possible.
+* What consequences remain unmeasured.
+* Which assumptions support the conclusion.
+
+Evidence can establish consequences and constraints, but does not independently confer authorization.
+
+For the present isolated research, irreversible operational actions should remain outside scope. Synthetic experiments may investigate irreversibility without affecting external systems.
+
+Do not substitute personal preference or AI judgment for missing evidence.
+
+S5 — Study Aperture integration
+
+My preference is to preserve Study Aperture as an independent methodological repository rather than absorb its entire architecture into Internet Forest Registry.
+
+GPT-6.2 recommends investigating a hybrid approach:
+
+* Maintain Study Aperture as an independently versioned methodological reference.
+* Keep Internet Forest Registry independently executable.
+* Import or reproduce only the necessary instruments, with explicit source provenance and version references.
+* Compare reproduced instruments against shared known-answer fixtures.
+* Register implementation differences and semantic transformations.
+* Avoid circular dependencies and self-validation.
+
+If the preservation and semantic provenance instruments developed within Internet Forest Registry demonstrate applicability beyond this project, consider contributing them back to Study Aperture or an independent research repository.
+
+The evidence should determine whether copying, reimplementation or another integration method preserves the required functionality.
+
+Decision procedure
+
+For all three questions, preserve the chain:
+
+Source → Observation → Assumptions → Derivation → Experiment → Result → Independent verification → Scoped conclusion.
+
+Where the chain is incomplete, register the gap rather than manufacture closure.
+
+Preserve original contributions, corrections and subsequent transformations independently.
+
+Status: Research direction supplied by the project originator. Architectural recommendations supplied by GPT-6.2. The integration approach has not yet been tested against the current implementations of either repository. No frozen preregistrations should be modified on the basis of this response alone.
