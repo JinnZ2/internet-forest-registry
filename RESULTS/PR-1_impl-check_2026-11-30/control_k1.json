@@ -1,0 +1,1005 @@
+{
+ "fixtures": "build/control_k1/forest_rare_edges",
+ "control": "k1",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "cells": [
+  {
+   "class": "continuous",
+   "N": 1,
+   "W": 7,
+   "detected": 3000,
+   "trials": 3000,
+   "recall": 1.0,
+   "wilson99": [
+    0.9977932483227272,
+    1.0
+   ],
+   "p_as_filed": 1.0,
+   "p_exact": 1.0,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "continuous",
+   "N": 1,
+   "W": 30,
+   "detected": 3000,
+   "trials": 3000,
+   "recall": 1.0,
+   "wilson99": [
+    0.9977932483227272,
+    1.0
+   ],
+   "p_as_filed": 1.0,
+   "p_exact": 1.0,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "continuous",
+   "N": 1,
+   "W": 90,
+   "detected": 3000,
+   "trials": 3000,
+   "recall": 1.0,
+   "wilson99": [
+    0.9977932483227272,
+    1.0
+   ],
+   "p_as_filed": 1.0,
+   "p_exact": 1.0,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "continuous",
+   "N": 100,
+   "W": 7,
+   "detected": 3000,
+   "trials": 3000,
+   "recall": 1.0,
+   "wilson99": [
+    0.9977932483227272,
+    1.0
+   ],
+   "p_as_filed": 1.0,
+   "p_exact": 1.0,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "continuous",
+   "N": 100,
+   "W": 30,
+   "detected": 3000,
+   "trials": 3000,
+   "recall": 1.0,
+   "wilson99": [
+    0.9977932483227272,
+    1.0
+   ],
+   "p_as_filed": 1.0,
+   "p_exact": 1.0,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "continuous",
+   "N": 100,
+   "W": 90,
+   "detected": 3000,
+   "trials": 3000,
+   "recall": 1.0,
+   "wilson99": [
+    0.9977932483227272,
+    1.0
+   ],
+   "p_as_filed": 1.0,
+   "p_exact": 1.0,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "continuous",
+   "N": 1000,
+   "W": 7,
+   "detected": 1555,
+   "trials": 3000,
+   "recall": 0.5183333333333333,
+   "wilson99": [
+    0.4948205980524831,
+    0.5417651543860169
+   ],
+   "p_as_filed": 0.9999990509407625,
+   "p_exact": 0.9999990509407625,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "continuous",
+   "N": 1000,
+   "W": 30,
+   "detected": 2846,
+   "trials": 3000,
+   "recall": 0.9486666666666667,
+   "wilson99": [
+    0.9372628695083116,
+    0.9580902719866156
+   ],
+   "p_as_filed": 1.0,
+   "p_exact": 1.0,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "continuous",
+   "N": 1000,
+   "W": 90,
+   "detected": 3000,
+   "trials": 3000,
+   "recall": 1.0,
+   "wilson99": [
+    0.9977932483227272,
+    1.0
+   ],
+   "p_as_filed": 1.0,
+   "p_exact": 1.0,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "daily",
+   "N": 1,
+   "W": 7,
+   "detected": 2999,
+   "trials": 3000,
+   "recall": 0.9996666666666667,
+   "wilson99": [
+    0.9971671891883439,
+    0.9999608636355014
+   ],
+   "p_as_filed": 0.9990881180344455,
+   "p_exact": 0.9990881180344455,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "daily",
+   "N": 1,
+   "W": 30,
+   "detected": 3000,
+   "trials": 3000,
+   "recall": 1.0,
+   "wilson99": [
+    0.9977932483227272,
+    1.0
+   ],
+   "p_as_filed": 0.9999999999999064,
+   "p_exact": 0.9999999999999064,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "daily",
+   "N": 1,
+   "W": 90,
+   "detected": 3000,
+   "trials": 3000,
+   "recall": 1.0,
+   "wilson99": [
+    0.9977932483227272,
+    1.0
+   ],
+   "p_as_filed": 1.0,
+   "p_exact": 1.0,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "daily",
+   "N": 100,
+   "W": 7,
+   "detected": 203,
+   "trials": 3000,
+   "recall": 0.06766666666666667,
+   "wilson99": [
+    0.05678308743718284,
+    0.08045835051309903
+   ],
+   "p_as_filed": 0.7204716154546614,
+   "p_exact": 0.7204716154546614,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "daily",
+   "N": 100,
+   "W": 30,
+   "detected": 754,
+   "trials": 3000,
+   "recall": 0.25133333333333335,
+   "wilson99": [
+    0.23149742032599702,
+    0.2722667375081666
+   ],
+   "p_as_filed": 0.9957583030768632,
+   "p_exact": 0.9957583030768632,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "daily",
+   "N": 100,
+   "W": 90,
+   "detected": 1735,
+   "trials": 3000,
+   "recall": 0.5783333333333334,
+   "wilson99": [
+    0.5549618304865185,
+    0.6013591117507089
+   ],
+   "p_as_filed": 0.9999999236834195,
+   "p_exact": 0.9999999236834195,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "daily",
+   "N": 1000,
+   "W": 7,
+   "detected": 26,
+   "trials": 3000,
+   "recall": 0.008666666666666666,
+   "wilson99": [
+    0.0052637100499985465,
+    0.014238124598201516
+   ],
+   "p_as_filed": 0.12949166615816377,
+   "p_exact": 0.12949166615816377,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "daily",
+   "N": 1000,
+   "W": 30,
+   "detected": 93,
+   "trials": 3000,
+   "recall": 0.031,
+   "wilson99": [
+    0.023827666775722983,
+    0.04024226629755889
+   ],
+   "p_as_filed": 0.44807000153074694,
+   "p_exact": 0.44807000153074694,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "daily",
+   "N": 1000,
+   "W": 90,
+   "detected": 238,
+   "trials": 3000,
+   "recall": 0.07933333333333334,
+   "wilson99": [
+    0.0675320716591322,
+    0.09299120875201329
+   ],
+   "p_as_filed": 0.8318673731248623,
+   "p_exact": 0.8318673731248623,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "monthly",
+   "N": 1,
+   "W": 7,
+   "detected": 635,
+   "trials": 3000,
+   "recall": 0.21166666666666667,
+   "wilson99": [
+    0.19310315457313937,
+    0.23150273889408796
+   ],
+   "p_as_filed": 0.20811043366321835,
+   "p_exact": 0.20811043366321835,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "monthly",
+   "N": 1,
+   "W": 30,
+   "detected": 1888,
+   "trials": 3000,
+   "recall": 0.6293333333333333,
+   "wilson99": [
+    0.6063574707339591,
+    0.6517383828321862
+   ],
+   "p_as_filed": 0.6321205588285577,
+   "p_exact": 0.6321205588285577,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "monthly",
+   "N": 1,
+   "W": 90,
+   "detected": 2853,
+   "trials": 3000,
+   "recall": 0.951,
+   "wilson99": [
+    0.9398154010379696,
+    0.9601941089491302
+   ],
+   "p_as_filed": 0.950212931632136,
+   "p_exact": 0.950212931632136,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "monthly",
+   "N": 100,
+   "W": 7,
+   "detected": 4,
+   "trials": 3000,
+   "recall": 0.0013333333333333333,
+   "wilson99": [
+    0.0003967674867988171,
+    0.004470766186001248
+   ],
+   "p_as_filed": 0.04159839909339902,
+   "p_exact": 0.04159839909339902,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "monthly",
+   "N": 100,
+   "W": 30,
+   "detected": 31,
+   "trials": 3000,
+   "recall": 0.010333333333333333,
+   "wilson99": [
+    0.0065420372238301,
+    0.016285774918779052
+   ],
+   "p_as_filed": 0.16647623291831903,
+   "p_exact": 0.16647623291831903,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "monthly",
+   "N": 100,
+   "W": 90,
+   "detected": 88,
+   "trials": 3000,
+   "recall": 0.029333333333333333,
+   "wilson99": [
+    0.0223775186070682,
+    0.03836643697180458
+   ],
+   "p_as_filed": 0.4208994686511347,
+   "p_exact": 0.4208994686511347,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "monthly",
+   "N": 1000,
+   "W": 7,
+   "detected": 1,
+   "trials": 3000,
+   "recall": 0.0003333333333333333,
+   "wilson99": [
+    3.913636449851335e-05,
+    0.002832810811656097
+   ],
+   "p_as_filed": 0.0046119304432771235,
+   "p_exact": 0.0046119304432771235,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "monthly",
+   "N": 1000,
+   "W": 30,
+   "detected": 5,
+   "trials": 3000,
+   "recall": 0.0016666666666666668,
+   "wilson99": [
+    0.0005570377404449625,
+    0.00497569143123692
+   ],
+   "p_as_filed": 0.019616184154993888,
+   "p_exact": 0.019616184154993888,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "monthly",
+   "N": 1000,
+   "W": 90,
+   "detected": 5,
+   "trials": 3000,
+   "recall": 0.0016666666666666668,
+   "wilson99": [
+    0.0005570377404449625,
+    0.00497569143123692
+   ],
+   "p_as_filed": 0.05770171662589407,
+   "p_exact": 0.05770171662589407,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "quarterly",
+   "N": 1,
+   "W": 7,
+   "detected": 206,
+   "trials": 3000,
+   "recall": 0.06866666666666667,
+   "wilson99": [
+    0.057700827362282756,
+    0.08153619708464456
+   ],
+   "p_as_filed": 0.07403892135768397,
+   "p_exact": 0.07403892135768397,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "quarterly",
+   "N": 1,
+   "W": 30,
+   "detected": 835,
+   "trials": 3000,
+   "recall": 0.2783333333333333,
+   "wilson99": [
+    0.2577631517974218,
+    0.29988184144616903
+   ],
+   "p_as_filed": 0.28083921967234826,
+   "p_exact": 0.28083921967234826,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "quarterly",
+   "N": 1,
+   "W": 90,
+   "detected": 1848,
+   "trials": 3000,
+   "recall": 0.616,
+   "wilson99": [
+    0.5928953976755039,
+    0.6385926359353687
+   ],
+   "p_as_filed": 0.6280556337598275,
+   "p_exact": 0.6280556337598275,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "quarterly",
+   "N": 100,
+   "W": 7,
+   "detected": 2,
+   "trials": 3000,
+   "recall": 0.0006666666666666666,
+   "wilson99": [
+    0.00013016329616534266,
+    0.003406979378871086
+   ],
+   "p_as_filed": 0.013909514835473868,
+   "p_exact": 0.013909514835473868,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "quarterly",
+   "N": 100,
+   "W": 30,
+   "detected": 9,
+   "trials": 3000,
+   "recall": 0.003,
+   "wilson99": [
+    0.0013033227354962251,
+    0.0068901884317129295
+   ],
+   "p_as_filed": 0.0582643592264922,
+   "p_exact": 0.0582643592264922,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "quarterly",
+   "N": 100,
+   "W": 90,
+   "detected": 21,
+   "trials": 3000,
+   "recall": 0.007,
+   "wilson99": [
+    0.00402311375981599,
+    0.012152743393974982
+   ],
+   "p_as_filed": 0.1648066631031735,
+   "p_exact": 0.1648066631031735,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "quarterly",
+   "N": 1000,
+   "W": 7,
+   "detected": 0,
+   "trials": 3000,
+   "recall": 0.0,
+   "wilson99": [
+    2.168404344971009e-19,
+    0.0022067516772727924
+   ],
+   "p_as_filed": 0.001522772877666001,
+   "p_exact": 0.001522772877666001,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "quarterly",
+   "N": 1000,
+   "W": 30,
+   "detected": 0,
+   "trials": 3000,
+   "recall": 0.0,
+   "wilson99": [
+    2.168404344971009e-19,
+    0.0022067516772727924
+   ],
+   "p_as_filed": 0.006509861901506819,
+   "p_exact": 0.006509861901506819,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "quarterly",
+   "N": 1000,
+   "W": 90,
+   "detected": 3,
+   "trials": 3000,
+   "recall": 0.001,
+   "wilson99": [
+    0.00025262417712601103,
+    0.003949713996792236
+   ],
+   "p_as_filed": 0.019402726675483817,
+   "p_exact": 0.019402726675483817,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "yearly",
+   "N": 1,
+   "W": 7,
+   "detected": 62,
+   "trials": 3000,
+   "recall": 0.020666666666666667,
+   "wilson99": [
+    0.014958155953951429,
+    0.028490716653994084
+   ],
+   "p_as_filed": 0.018995352771274288,
+   "p_exact": 0.018995352771274288,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "yearly",
+   "N": 1,
+   "W": 30,
+   "detected": 229,
+   "trials": 3000,
+   "recall": 0.07633333333333334,
+   "wilson99": [
+    0.06475968146600022,
+    0.08977683945520892
+   ],
+   "p_as_filed": 0.07890470665604521,
+   "p_exact": 0.07890470665604521,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "yearly",
+   "N": 1,
+   "W": 90,
+   "detected": 644,
+   "trials": 3000,
+   "recall": 0.21466666666666667,
+   "wilson99": [
+    0.1959981022650138,
+    0.2345945506921499
+   ],
+   "p_as_filed": 0.21852751874471654,
+   "p_exact": 0.21852751874471654,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "yearly",
+   "N": 100,
+   "W": 7,
+   "detected": 1,
+   "trials": 3000,
+   "recall": 0.0003333333333333333,
+   "wilson99": [
+    3.913636449851335e-05,
+    0.002832810811656097
+   ],
+   "p_as_filed": 0.003486105093795322,
+   "p_exact": 0.003486105093795322,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "yearly",
+   "N": 100,
+   "W": 30,
+   "detected": 1,
+   "trials": 3000,
+   "recall": 0.0003333333333333333,
+   "wilson99": [
+    3.913636449851335e-05,
+    0.002832810811656097
+   ],
+   "p_as_filed": 0.014855110879961941,
+   "p_exact": 0.014855110879961941,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "yearly",
+   "N": 100,
+   "W": 90,
+   "detected": 4,
+   "trials": 3000,
+   "recall": 0.0013333333333333333,
+   "wilson99": [
+    0.0003967674867988171,
+    0.004470766186001248
+   ],
+   "p_as_filed": 0.04390658782359902,
+   "p_exact": 0.04390658782359902,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "yearly",
+   "N": 1000,
+   "W": 7,
+   "detected": 0,
+   "trials": 3000,
+   "recall": 0.0,
+   "wilson99": [
+    2.168404344971009e-19,
+    0.0022067516772727924
+   ],
+   "p_as_filed": 0.00037986741071005525,
+   "p_exact": 0.00037986741071005525,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "yearly",
+   "N": 1000,
+   "W": 30,
+   "detected": 0,
+   "trials": 3000,
+   "recall": 0.0,
+   "wilson99": [
+    2.168404344971009e-19,
+    0.0022067516772727924
+   ],
+   "p_as_filed": 0.001626987498257293,
+   "p_exact": 0.001626987498257293,
+   "pass_as_filed": true,
+   "pass_amended": true
+  },
+  {
+   "class": "yearly",
+   "N": 1000,
+   "W": 90,
+   "detected": 1,
+   "trials": 3000,
+   "recall": 0.0003333333333333333,
+   "wilson99": [
+    3.913636449851335e-05,
+    0.002832810811656097
+   ],
+   "p_as_filed": 0.0048730255365929676,
+   "p_exact": 0.0048730255365929676,
+   "pass_as_filed": false,
+   "pass_amended": false
+  },
+  {
+   "class": "failover_only",
+   "N": 1,
+   "W": 7,
+   "detected": 200,
+   "trials": 3000,
+   "recall": 0.06666666666666667,
+   "wilson99": [
+    0.05586607986397509,
+    0.07937977158966131
+   ],
+   "p_as_filed": 0.019868923552790435,
+   "p_exact": 0.01984609463938765,
+   "pass_as_filed": false,
+   "fixtures_with_overlap": 2,
+   "p_overlap": 0.019868923552790435,
+   "overlap_wilson99_n30": [
+    0.013131331935656854,
+    0.2771628298533725
+   ],
+   "subcheck_A_pass": true,
+   "detections_without_overlap": 0,
+   "conditional_expected": 200.0,
+   "conditional_pvalue": 1.0,
+   "subcheck_B_pass": true,
+   "pass_amended": true
+  },
+  {
+   "class": "failover_only",
+   "N": 1,
+   "W": 30,
+   "detected": 100,
+   "trials": 3000,
+   "recall": 0.03333333333333333,
+   "wilson99": [
+    0.02586803648606114,
+    0.042858265079393464
+   ],
+   "p_as_filed": 0.08285533255358767,
+   "p_exact": 0.08283254228464958,
+   "pass_as_filed": false,
+   "fixtures_with_overlap": 1,
+   "p_overlap": 0.08285533255358767,
+   "overlap_wilson99_n30": [
+    0.003925688565395352,
+    0.2317757164381747
+   ],
+   "subcheck_A_pass": true,
+   "detections_without_overlap": 0,
+   "conditional_expected": 100.0,
+   "conditional_pvalue": 1.0,
+   "subcheck_B_pass": true,
+   "pass_amended": true
+  },
+  {
+   "class": "failover_only",
+   "N": 1,
+   "W": 90,
+   "detected": 200,
+   "trials": 3000,
+   "recall": 0.06666666666666667,
+   "wilson99": [
+    0.05586607986397509,
+    0.07937977158966131
+   ],
+   "p_as_filed": 0.24590588645053246,
+   "p_exact": 0.24588345377607965,
+   "pass_as_filed": false,
+   "fixtures_with_overlap": 2,
+   "p_overlap": 0.24590588645053246,
+   "overlap_wilson99_n30": [
+    0.013131331935656854,
+    0.2771628298533725
+   ],
+   "subcheck_A_pass": true,
+   "detections_without_overlap": 0,
+   "conditional_expected": 200.0,
+   "conditional_pvalue": 1.0,
+   "subcheck_B_pass": true,
+   "pass_amended": true
+  },
+  {
+   "class": "failover_only",
+   "N": 100,
+   "W": 7,
+   "detected": 95,
+   "trials": 3000,
+   "recall": 0.03166666666666667,
+   "wilson99": [
+    0.024409462371760407,
+    0.040990861699285105
+   ],
+   "p_as_filed": 0.019868566071261175,
+   "p_exact": 0.019743220169641612,
+   "pass_as_filed": false,
+   "fixtures_with_overlap": 2,
+   "p_overlap": 0.019868923552790435,
+   "overlap_wilson99_n30": [
+    0.013131331935656854,
+    0.2771628298533725
+   ],
+   "subcheck_A_pass": true,
+   "detections_without_overlap": 0,
+   "conditional_expected": 199.99640160144244,
+   "conditional_pvalue": 0.0,
+   "subcheck_B_pass": false,
+   "pass_amended": false
+  },
+  {
+   "class": "failover_only",
+   "N": 100,
+   "W": 30,
+   "detected": 41,
+   "trials": 3000,
+   "recall": 0.013666666666666667,
+   "wilson99": [
+    0.009181236074875046,
+    0.02029853105655229
+   ],
+   "p_as_filed": 0.08285384182104194,
+   "p_exact": 0.08272870853137577,
+   "pass_as_filed": false,
+   "fixtures_with_overlap": 1,
+   "p_overlap": 0.08285533255358767,
+   "overlap_wilson99_n30": [
+    0.003925688565395352,
+    0.2317757164381747
+   ],
+   "subcheck_A_pass": true,
+   "detections_without_overlap": 0,
+   "conditional_expected": 99.99820080072122,
+   "conditional_pvalue": 2.2537873274834917e-252,
+   "subcheck_B_pass": false,
+   "pass_amended": false
+  },
+  {
+   "class": "failover_only",
+   "N": 100,
+   "W": 90,
+   "detected": 96,
+   "trials": 3000,
+   "recall": 0.032,
+   "wilson99": [
+    0.024700717254548917,
+    0.04136480231537841
+   ],
+   "p_as_filed": 0.24590146211359698,
+   "p_exact": 0.24577831566933808,
+   "pass_as_filed": false,
+   "fixtures_with_overlap": 2,
+   "p_overlap": 0.24590588645053246,
+   "overlap_wilson99_n30": [
+    0.013131331935656854,
+    0.2771628298533725
+   ],
+   "subcheck_A_pass": true,
+   "detections_without_overlap": 0,
+   "conditional_expected": 199.99640160144244,
+   "conditional_pvalue": 0.0,
+   "subcheck_B_pass": false,
+   "pass_amended": false
+  },
+  {
+   "class": "failover_only",
+   "N": 1000,
+   "W": 7,
+   "detected": 8,
+   "trials": 3000,
+   "recall": 0.0026666666666666666,
+   "wilson99": [
+    0.001104559077629832,
+    0.006423756590697505
+   ],
+   "p_as_filed": 0.013816318477188535,
+   "p_exact": 0.013432355480589832,
+   "pass_as_filed": false,
+   "fixtures_with_overlap": 2,
+   "p_overlap": 0.019868923552790435,
+   "overlap_wilson99_n30": [
+    0.013131331935656854,
+    0.2771628298533725
+   ],
+   "subcheck_A_pass": true,
+   "detections_without_overlap": 0,
+   "conditional_expected": 139.07465535794606,
+   "conditional_pvalue": 2.3457567544727303e-87,
+   "subcheck_B_pass": false,
+   "pass_amended": false
+  },
+  {
+   "class": "failover_only",
+   "N": 1000,
+   "W": 30,
+   "detected": 10,
+   "trials": 3000,
+   "recall": 0.0033333333333333335,
+   "wilson99": [
+    0.0015082954252095492,
+    0.007350411240881424
+   ],
+   "p_as_filed": 0.05761538409729106,
+   "p_exact": 0.05724198132647238,
+   "pass_as_filed": false,
+   "fixtures_with_overlap": 1,
+   "p_overlap": 0.08285533255358767,
+   "overlap_wilson99_n30": [
+    0.003925688565395352,
+    0.2317757164381747
+   ],
+   "subcheck_A_pass": true,
+   "detections_without_overlap": 0,
+   "conditional_expected": 69.53732767897303,
+   "conditional_pvalue": 1.663073051981685e-35,
+   "subcheck_B_pass": false,
+   "pass_amended": false
+  },
+  {
+   "class": "failover_only",
+   "N": 1000,
+   "W": 90,
+   "detected": 9,
+   "trials": 3000,
+   "recall": 0.003,
+   "wilson99": [
+    0.0013033227354962251,
+    0.0068901884317129295
+   ],
+   "p_as_filed": 0.17099638204299009,
+   "p_exact": 0.17091919008598938,
+   "pass_as_filed": false,
+   "fixtures_with_overlap": 2,
+   "p_overlap": 0.24590588645053246,
+   "overlap_wilson99_n30": [
+    0.013131331935656854,
+    0.2771628298533725
+   ],
+   "subcheck_A_pass": true,
+   "detections_without_overlap": 0,
+   "conditional_expected": 139.07465535794606,
+   "conditional_pvalue": 1.1450941590522338e-85,
+   "subcheck_B_pass": false,
+   "pass_amended": false
+  }
+ ],
+ "failing_cells_as_filed": 32,
+ "failing_cells_amended": 29,
+ "verdict_as_filed": "IMPLEMENTATION_FAULT",
+ "verdict_amended": "IMPLEMENTATION_FAULT"
+}
