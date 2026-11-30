@@ -116,3 +116,35 @@ def rebuild(case_dir, arm):
         ev = _load(case_dir, f"rec_{arm}.json")["events"]
         return _fns(m, {m.replay(s, ev) for s in m.states}), {}
     raise ValueError(arm)
+
+
+# ADDENDUM P15 (decided by the user 2026-11-30): without history or state, return the
+# candidate set; never assume the documented default state.
+SET_RECORDS = ("multiset", "trunc_1", "trunc_2", "trunc_4", "trunc_8")
+
+
+def rebuild_default(case_dir, records):
+    """Registry rebuild under P15, using whichever preserved records are listed in `records`.
+
+    records: subset of {"state", "full", "obs"} | SET_RECORDS. A correct state or full history
+    gives one function. Otherwise the result is the intersection of the candidate sets from
+    every listed set-valued record, narrowed by a logged observation if one is listed. Each of
+    those sets contains the truth (PR-8 K1), so the intersection does too. With no records the
+    result is the full candidate set (arm none_set), never the default-state guess.
+    """
+    records = set(records)
+    unknown = records - {"state", "full", "obs", *SET_RECORDS}
+    if unknown:
+        raise ValueError(f"unknown records: {sorted(unknown)}")
+    if "state" in records:
+        return rebuild(case_dir, "state")[0]
+    if "full" in records:
+        return rebuild(case_dir, "full")[0]
+    cands = set(rebuild(case_dir, "none_set")[0])
+    for r in SET_RECORDS:
+        if r in records:
+            cands &= set(rebuild(case_dir, r)[0])
+    if "obs" in records:
+        obs = _load(case_dir, "rec_obs.json")
+        cands = {c for c in cands if c[obs["probe"]] == obs["output"]}
+    return sorted(cands)
