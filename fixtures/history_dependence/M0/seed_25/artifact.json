@@ -1,0 +1,27 @@
+{
+ "cls": "M0",
+ "events": "FRX",
+ "n_probes": 4,
+ "prefs": [
+  [
+   "primary",
+   "backup"
+  ],
+  [
+   "backup",
+   "primary"
+  ],
+  [
+   "primary",
+   "backup"
+  ],
+  [
+   "backup",
+   "primary"
+  ]
+ ],
+ "s0": null,
+ "state_space": [
+  null
+ ]
+}

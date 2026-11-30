@@ -1,0 +1,23 @@
+{
+ "events": [
+  "X",
+  "X",
+  "X",
+  "F",
+  "X",
+  "R",
+  "X",
+  "X",
+  "F",
+  "R",
+  "R",
+  "X"
+ ],
+ "function": [
+  "none",
+  "none",
+  "none",
+  "none"
+ ],
+ "state": "FRRX"
+}
