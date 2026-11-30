@@ -13,10 +13,11 @@ This repo is for a faceted registry of Internet and infrastructure pieces. Each 
 | `REVIEWS/2026-11-30_gpt-6.2_IFR-REVIEW-GPT-01/review.txt` | Outside review, kept exactly as received | GPT-6.2 |
 | `REVIEWS/.../PROVENANCE.md`, `CLAIM_CHECK.md` | Provenance record, and a check of the review's claims against the source | Perplexity Computer |
 | `READING_NOTES.md` | Dated notes on places where a reader's summary differs from the source | Perplexity Computer |
+| `PREREG/` | Pre-registered checks PR-1 to PR-6, frozen by hash and not yet run | Perplexity Computer |
 | `CORRECTIONS/` | Dated notes beside the original claims. Originals are never overwritten | Perplexity Computer |
 
-`HASHES.sha256` pins the three files kept exactly as received. CI runs `sha256sum -c HASHES.sha256` and fails if any of them changes.
+`HASHES.sha256` pins the three files kept exactly as received and the six filed pre-registrations. CI runs `sha256sum -c HASHES.sha256` and fails if any of them changes.
 
 ## What this repo does not yet establish
 
-It does not establish that any proposal here is valid. It also does not show that forest roles help people understand networks better than plain engineering labels would. None of the pre-registered checks have been filed or run.
+It does not establish that any proposal here is valid. It also does not show that forest roles help people understand networks better than plain engineering labels would. The pre-registered checks have been filed but not run.
