@@ -1,0 +1,935 @@
+INTERNET FOREST REGISTRY
+
+Independent Technical and Functional Architecture Review
+
+Review ID: IFR-REVIEW-GPT-01
+Reviewer: GPT-6.2
+Date: 2026-11-30
+Material reviewed: DeepSeek’s Internet Forest Registry, legacy discovery, interconnection mapping and dependency analysis proposals
+Review status: Preliminary conceptual audit
+Implementation status: PROPOSED — NOT TESTED
+Experimental boundary: Isolated synthetic environments only
+
+⸻
+
+1. Scope and source limitations
+
+This review examines the DeepSeek proposal across the following dimensions:
+
+* Ontological consistency.
+* Ecological and engineering correspondence.
+* Functional classification.
+* Dependency geometry.
+* Temporal behavior.
+* Physical resource accounting.
+* Legacy infrastructure.
+* Measurement validity.
+* Provenance and evidence.
+* Recovery, recycling and transformation.
+* Experimental verification.
+
+The original internet-forest-registry-plan.md was referenced through a local iPhone file address and was not accessible to the reviewer. A search of the available file library did not locate it.
+
+Consequently, this document evaluates DeepSeek’s supplied text independently. It does not establish agreement or disagreement with the original plan.
+
+No implementation, live discovery, external infrastructure inspection or repository modification was performed.
+
+⸻
+
+2. Executive assessment
+
+DeepSeek’s proposal establishes a useful foundation for moving beyond conventional infrastructure inventories toward a relational registry of components, functions, dependencies, provenance and lifecycle transformations.
+
+Its strongest architectural contributions are:
+
+* Faceted classification.
+* Multiple functional roles per component.
+* Relationship graphs.
+* Dependency trees derived from graphs.
+* Relationship-level provenance.
+* Complementary discovery instruments.
+* Physical and logical lifecycle distinctions.
+* Continuous reassessment.
+* Material recovery and repurposing.
+
+The principal architectural limitation is the treatment of the forest primarily as a source of descriptive labels for conventional engineering categories.
+
+This risks excluding functional mechanisms present in ecological systems before those mechanisms can be investigated for engineering applicability.
+
+Additional defects include premature functional judgments, static dependency classifications, unsupported risk aggregation, insufficient observation boundaries and incomplete resource accounting.
+
+The recommended extension is a condition-dependent functional registry that preserves ecological and engineering representations independently and investigates their correspondences.
+
+⸻
+
+3. Review disposition register
+
+Component	Disposition
+Faceted ontology	RETAIN
+Multiple functional roles	RETAIN
+Relationship graph	EXTEND
+Derived dependency trees	RETAIN
+Relationship provenance	RETAIN
+Lifecycle classifications	EXTEND
+Discovery instruments	EXTEND
+Legacy classifications	RECONSTRUCT
+Necessity classifications	RECONSTRUCT
+Composite risk scoring	RECONSTRUCT
+Recycling framework	EXTEND
+Continuous reassessment	RETAIN
+Physical resource accounting	ADD
+Ecological functional representation	ADD
+Observation coverage ledger	ADD
+Positive contribution measurement	ADD
+Experimental isolation	ADD
+
+These dispositions are reviewer proposals, not accepted project decisions.
+
+⸻
+
+4. Finding F01 — Ecological representation reduced to metaphor
+
+Source: DeepSeek’s core architectural framing.
+
+DeepSeek states:
+
+“The forest gives us role names; engineering needs identifiers, relationships, lifecycle, provenance, and evidence.”
+
+This establishes an asymmetrical translation.
+
+The forest supplies terminology while engineering supplies the operative structure.
+
+However, ecological systems already contain functional organization involving:
+
+* Resource exchange.
+* Distributed regulation.
+* Feedback.
+* Succession.
+* Dormancy.
+* Material transformation.
+* Regeneration.
+* Functional substitution.
+* Reciprocal coupling.
+* Environmental calibration.
+
+These mechanisms should remain available for independent investigation.
+
+Proposed amendment
+
+Maintain three separate structures:
+
+1. Ecological functional representation.
+2. Internet engineering representation.
+3. Correspondence and translation ledger.
+
+Neither representation should automatically replace the other.
+
+The correspondence ledger should distinguish:
+
+* Symbolic correspondence.
+* Structural correspondence.
+* Functional correspondence.
+* Operational correspondence.
+* Partial correspondence.
+* Unresolved correspondence.
+* Demonstrated incompatibility.
+
+A shared label does not establish functional equivalence.
+
+⸻
+
+5. Finding F02 — Missing ecological mechanisms
+
+The existing forest classification can be extended beyond anatomical categories.
+
+Ecological mechanism	Candidate engineering investigation
+Succession	Infrastructure transition after disturbance
+Dormancy	Contingency-dependent functionality
+Nutrient cycling	Resource recovery
+Mycorrhizal exchange	Distributed resource allocation
+Decomposition	Transformation into reusable inputs
+Ecological niches	Condition-specific specialization
+Seasonal variation	Temporal dependency changes
+Distributed regeneration	Decentralized recovery
+Functional redundancy	Substitution across different components
+Symbiosis	Mutually sustaining operations
+Watershed coupling	Shared upstream resources
+Seed dispersal	Distributed restoration capability
+Ecological memory	Persistence of recovery-enabling structures
+Disturbance adaptation	Reconfiguration under changed conditions
+
+Evidence status: PROPOSED.
+
+These correspondences are candidates for investigation. They are not claims that ecological and internet systems operate through identical mechanisms.
+
+⸻
+
+6. Finding F03 — Static representation of dynamic relationships
+
+DeepSeek’s dependency graph is preferable to a hierarchy for representing shared dependencies and cycles. However, its proposed implementation does not sufficiently represent changing operating conditions.
+
+A component may perform different functions under different combinations of environmental and system conditions.
+
+Proposed representation:
+
+G(t,c) = (V(t,c), E(t,c))
+t = time
+c = operating conditions
+V = components and processes
+E = active, dormant or conditional relationships
+
+A relationship may be:
+
+* Inactive during normal operation.
+* Activated during disturbance.
+* Essential during recovery.
+* Substitutable during one operating regime.
+* Non-substitutable during another.
+
+Synthetic counterexample
+
+NORMAL OPERATION
+Service
+  ├── Primary resource: ACTIVE
+  └── Legacy resource: DORMANT
+DISTURBANCE OPERATION
+Service
+  ├── Primary resource: FAILED
+  └── Legacy resource: ACTIVE / REQUIRED
+
+The legacy resource can exhibit no observed traffic during the normal observation window while retaining essential contingency functionality.
+
+Therefore, observed inactivity cannot independently establish functional redundancy or obsolescence.
+
+Proposed amendment
+
+Every functional relationship should carry:
+
+operating_regime
+activation_conditions
+deactivation_conditions
+observation_window
+validity_interval
+functional_contribution
+substitution_conditions
+recovery_contribution
+evidence_refs
+
+⸻
+
+7. Finding F04 — Legacy terminology embeds untested judgments
+
+DeepSeek introduces ecological labels for legacy infrastructure. These labels combine observations with conclusions that have not necessarily been established.
+
+Label	Observable condition	Conclusion requiring separate evidence
+Coppice	Repeated modification	Modification caused degradation
+Snag	Vendor support ended	Functionally dead infrastructure
+Feral	Unregistered component	Uncontrolled or undesirable operation
+Necrotic	No observed activity	No remaining functionality
+Invasive	Expanding replication	Expansion causes degradation
+Heart rot	Internal deterioration indicator	Overall functional inadequacy
+Ranger-less	No recorded owner	No maintenance or regulation
+
+A legacy component may retain functionality unavailable in its proposed replacement.
+
+Possible contributions include:
+
+* Repairability.
+* Low energy requirements.
+* Offline operation.
+* Compatibility with specialized equipment.
+* Independent recovery paths.
+* Reduced dependency requirements.
+* Long-term operational knowledge.
+* Environmental tolerance.
+* Continued operation without external services.
+
+These contributions require measurement.
+
+Proposed amendment
+
+Separate:
+
+chronological_age
+vendor_support_status
+observed_condition
+measured_functionality
+maintenance_requirements
+repairability
+operating_cost
+dependency_requirements
+recovery_capability
+documentation_status
+custody_status
+
+Age, documentation and vendor support must not automatically determine functional adequacy.
+
+⸻
+
+8. Finding F05 — Dependency classifications collapse independent properties
+
+DeepSeek proposes five necessity classifications:
+
+required
+optional
+vestigial
+accidental
+harmful
+
+These are not mutually exclusive properties.
+
+A dependency can simultaneously be required, emergent, undocumented and degrading under particular conditions.
+
+Proposed replacement
+
+Classification axis	Candidate values
+Necessity	Required, substitutable, nonrequired, unknown
+Activation	Continuous, intermittent, dormant, conditional
+Origin	Designed, emergent, inherited, unknown
+Documentation	Recorded, partial, unrecorded
+Contribution	Sustaining, degrading, mixed, unmeasured
+Recoverability	Recoverable, conditional, irreversible, unknown
+Evidence basis	Observed, derived, estimated, proposed, unmeasured
+
+The original forest labels may be retained as additional descriptors.
+
+They must not overwrite independent measurements.
+
+⸻
+
+9. Finding F06 — Missing dependency geometries
+
+Pairwise relationships alone do not adequately express joint necessity, conditional substitution or collective functionality.
+
+Consider a service requiring electricity, cooling and at least one of two network providers.
+
+F = P AND C AND (N1 OR N2)
+F  = functional service
+P  = electricity
+C  = cooling
+N1 = network provider 1
+N2 = network provider 2
+
+An unqualified dependency list does not preserve the difference between jointly necessary and substitutable resources.
+
+Required relationship extensions
+
+* Joint necessity.
+* Alternative pathways.
+* Threshold activation.
+* Reciprocal relationships.
+* Feedback.
+* Inhibition.
+* Delayed effects.
+* Shared upstream dependencies.
+* Conditional substitution.
+* Collective contribution.
+
+Candidate implementation
+
+A temporal typed hypergraph, or a conventional graph with explicit dependency-group nodes.
+
+The implementation choice remains open.
+
+⸻
+
+10. Finding F07 — Unsupported graph-derived conclusions
+
+Several proposed graph-analysis rules exceed what their measurements establish.
+
+Proposed inference	Technical limitation
+High fan-in identifies a single point of failure	Fan-in does not establish lack of substitution
+Longest chain determines recovery time	Recovery depends on duration, concurrency and constraints
+Cycles are almost always accidental	Feedback and reciprocal regulation can require cycles
+No traffic establishes an orphan	Dormancy and incomplete observation remain possible
+Deep chains necessarily increase failure probability	Reliability depends on component and relationship geometry
+Multiple providers establish redundancy	Providers may share upstream resources
+Flow data establishes the real graph	Flow data is a sampled projection
+Graphs tell the truth	Graphs encode observations, assumptions and omissions
+
+A graph is a representation of a system.
+
+Properties of that representation do not independently establish corresponding properties of the physical system.
+
+Proposed amendment
+
+Every derived graph claim should identify:
+
+claim
+source_graph_version
+derivation_method
+assumptions
+operating_conditions
+observation_coverage
+known_omissions
+measurement_validity
+evidence_refs
+
+⸻
+
+11. Finding F08 — Missing physical resource accounting
+
+The proposal identifies material infrastructure but does not adequately account for resource transformation and exchange.
+
+For a defined resource stock:
+
+dS/dt = J_in - J_out + P - C
+S     = resource stock
+J_in  = incoming flow
+J_out = outgoing flow
+P     = production or transformation into the stock
+C     = consumption or transformation out of the stock
+
+The accounting boundary and units must be declared.
+
+Separate ledgers should be maintained for:
+
+* Electrical energy.
+* Heat generation and transfer.
+* Water and cooling resources.
+* Metals, polymers and other materials.
+* Hardware service life.
+* Repair and replacement inputs.
+* Computational capacity.
+* Information storage and replication.
+* Maintenance labor and knowledge availability.
+
+Information replication does not obey material conservation in the same form as physical resource stocks. Its physical carriers and energetic requirements require separate accounting.
+
+Recycling assessment
+
+Recycling should not be established solely through disposal or transfer records.
+
+The registry should distinguish:
+
+material_received
+material_recovered
+material_reused
+material_transformed
+material_lost
+residual_waste
+energy_consumed
+externalized_cost
+new_function_enabled
+
+This permits investigation of whether a transformation sustains another function or merely displaces resource expenditure beyond the observation boundary.
+
+⸻
+
+12. Finding F09 — Unsupported composite risk scoring
+
+DeepSeek proposes:
+
+priority = blast_radius × exposure × exploitability
+           × (1 + ownerless)
+
+This formulation assumes:
+
+* Compatible numerical scales.
+* Justified multiplication.
+* A specified interaction between variables.
+* Appropriate weighting.
+* A defined decision objective.
+
+These assumptions are not established.
+
+A zero-valued multiplicative factor also eliminates the entire score, even where other consequential mechanisms remain.
+
+Proposed amendment
+
+Initially preserve independent measurements:
+
+R = (B, E, X, O, D, U, T, C)
+B = consequence
+E = exposure
+X = exploitability
+O = custody condition
+D = data sensitivity
+U = substitutability
+T = recovery time
+C = uncertainty
+
+Do not aggregate these into a single score until the following have been declared:
+
+* Decision objective.
+* Objective owner.
+* Units and normalization.
+* Weighting mechanism.
+* Interaction assumptions.
+* Missing-data handling.
+* Validation procedure.
+
+Differences may be exposed without automatically producing rankings.
+
+⸻
+
+13. Finding F10 — Discovery instruments lack coverage accounting
+
+DeepSeek correctly identifies complementary discovery methods.
+
+However, each instrument observes only particular channels.
+
+Instrument	Observation channel	Potential blind channel
+Flow records	Communication activity	Dormant and non-network relationships
+Configuration records	Declared relationships	Emergent behavior
+Physical inventory	Material presence	Logical functionality
+Organizational records	Recorded custody	Informal maintenance
+Testimony	Operational knowledge	Unwitnessed conditions
+Controlled simulation	Tested behavior	Unrepresented operating regimes
+
+An absent record is not independently evidence of an absent relationship.
+
+Proposed discovery record
+
+discovery_record:
+  instrument_id:
+  observation_channel:
+  observation_window:
+  operating_regime:
+  coverage:
+  sensitivity:
+  detection_floor:
+  blind_channels:
+  assumptions:
+  evidence_basis:
+  measurement_validity:
+  outcome:
+  evidence_refs:
+  expiry_condition:
+
+Candidate outcome vocabulary
+
+DETECTED
+NOT_DETECTED_WITHIN_SCOPE
+BELOW_DETECTION_FLOOR
+UNRESOLVED
+UNKNOWN
+NOT_TESTED
+
+Evidence basis, measurement validity and outcome should remain independent fields.
+
+⸻
+
+14. Finding F11 — Missing positive contribution instrument
+
+The proposed legacy workflow emphasizes identifying components for removal, replacement, patching or isolation.
+
+An equivalent instrument is needed to investigate what existing components contribute.
+
+Candidate measurement dimensions:
+
+normal_operation_contribution
+disturbance_operation_contribution
+recovery_contribution
+resource_efficiency
+functional_independence
+repairability
+interoperability
+environmental_tolerance
+retained_knowledge
+substitution_capability
+cross_boundary_contribution
+
+A component can consume resources under one operating regime while preserving system functionality under another.
+
+A local expenditure can also sustain a different part of the coupled system.
+
+Both effects should be recorded before a lifecycle decision is proposed.
+
+⸻
+
+15. Finding F12 — Lifecycle state and lifecycle action are conflated
+
+The original proposal combines lifecycle conditions, performance conditions and transformation actions.
+
+For example:
+
+active
+degraded
+archived
+recycled
+disposed
+
+These do not necessarily describe the same classification axis.
+
+A physical component can be active, degraded and composed of previously recycled materials.
+
+Proposed separation
+
+operational_state:
+  active | dormant | inactive | unknown
+functional_condition:
+  measured performance relative to declared requirements
+support_state:
+  supported | unsupported | independently maintained | unknown
+transformation_history:
+  repair | refurbishment | reuse | recycling | recovery
+custody_state:
+  recorded | disputed | unrecorded | unknown
+proposed_action:
+  retain | investigate | repair | replace | repurpose |
+  retire | recover | no_action
+
+Lifecycle actions must remain distinguishable from observed lifecycle states.
+
+⸻
+
+16. Finding F13 — Functional identity requires transformation lineage
+
+A stable registry identifier is useful for tracking records, but it does not establish that a component’s function remains stable.
+
+A physical component can be repurposed.
+
+A logical service can migrate between physical carriers.
+
+A component can divide into several functional components.
+
+Several components can combine into a new functional structure.
+
+The registry should distinguish:
+
+record_identifier
+physical_carrier_identifier
+functional_identifier
+configuration_version
+transformation_event
+predecessor_relationships
+successor_relationships
+
+Candidate transformation predicates:
+
+repurposed_as
+derived_from
+split_into
+combined_into
+migrated_to
+recovered_from
+substitutes_for
+regenerates
+
+This permits continuity of provenance without requiring continuity of function.
+
+⸻
+
+17. Proposed integrated architecture
+
+ECOLOGICAL REPRESENTATION
+           │
+           ├──────────────┐
+           │              │
+           │    ENGINEERING REPRESENTATION
+           │              │
+           ▼              ▼
+       CORRESPONDENCE LEDGER
+                │
+                ▼
+       TEMPORAL RELATIONAL REGISTRY
+                │
+                ▼
+       CONDITION-DEPENDENT GRAPH
+                │
+       ┌────────┼─────────┐
+       ▼        ▼         ▼
+   FUNCTION   RESOURCE   EVIDENCE
+   LEDGER     LEDGER     LEDGER
+       │        │         │
+       └────────┼─────────┘
+                ▼
+       EXPERIMENTAL SIMULATOR
+                │
+                ▼
+       DIFFERENTIAL INVESTIGATION
+                │
+                ▼
+       PROPOSED TRANSFORMATIONS
+                │
+                ▼
+       REASSESSMENT AND PROVENANCE
+
+No automated operational action is implied by this architecture.
+
+The simulator produces experimental findings, not production instructions.
+
+⸻
+
+18. Proposed minimal functional record
+
+record:
+  record_id:
+  entity_kind:
+  physical_carriers: []
+  functional_roles: []
+  ecological_correspondences: []
+  engineering_classifications: []
+  conditions:
+    operating_regime:
+    environmental_constraints:
+    activation_conditions:
+    validity_interval:
+  relationships:
+    dependency_groups: []
+    reciprocal_relationships: []
+    resource_flows: []
+    transformation_relationships: []
+  function:
+    declared_requirement:
+    measured_contribution:
+    substitution_conditions:
+    disturbance_contribution:
+    recovery_contribution:
+  resources:
+    inputs: []
+    outputs: []
+    stocks: []
+    transformations: []
+    accounting_boundary:
+  lifecycle:
+    operational_state:
+    functional_condition:
+    support_state:
+    custody_state:
+    transformation_history: []
+  evidence:
+    evidence_basis:
+    measurement_validity:
+    outcome:
+    observation_coverage:
+    blind_channels: []
+    evidence_refs: []
+    expiry_condition:
+  decisions:
+    proposed_action:
+    objective:
+    objective_owner:
+    assumptions: []
+    unresolved_questions: []
+    authorization:
+
+This is a conceptual record structure, not a finalized serialization schema.
+
+⸻
+
+19. Synthetic known-answer experiment register
+
+All experiments should use fictional components and isolated simulations.
+
+Test	Constructed condition	Expected result
+T01	Dormant backup activates during failure	Preserve conditional necessity
+T02	Two providers share one upstream resource	Detect false redundancy
+T03	Reciprocal dependency cycle	Preserve functional feedback
+T04	Unsupported but reliable component	Separate age from performance
+T05	Undocumented essential relationship	Separate documentation from necessity
+T06	Incomplete observation window	Preserve unknown status
+T07	Recycled component creates new functionality	Preserve transformation lineage
+T08	Required dependency also creates degradation	Preserve simultaneous properties
+T09	Apparent waste sustains another process	Detect cross-boundary contribution
+T10	Component changes role across operating regimes	Preserve temporal classification
+T11	Removal shifts resource expenditure elsewhere	Detect displaced costs
+T12	Different representations describe the same operation	Test correspondence fidelity
+T13	Multiple individually insufficient resources jointly sustain function	Detect collective necessity
+T14	Two substitute resources fail through a shared constraint	Detect conditional substitution failure
+T15	Repeated modification increases functionality	Prevent automatic legacy degradation inference
+T16	Missing custody record with demonstrated maintenance	Separate recorded ownership from maintenance
+T17	Functional service migrates between physical carriers	Preserve functional and physical lineage
+T18	Disturbance enables previously unavailable functionality	Detect emergent contribution
+T19	Identical graph topology with different operating dynamics	Prevent topology-only functional conclusions
+T20	Identical observations support competing explanations	Preserve unresolved branches
+
+Experimental acceptance requirements
+
+Each fixture should include:
+
+fixture_id
+declared_system_boundary
+initial_conditions
+known_answer
+observable_channels
+withheld_channels
+expected_classifications
+expected_unknowns
+false_positive_conditions
+false_negative_conditions
+acceptance_criteria
+
+Results should distinguish successful detection from correct abstention.
+
+No experiment has yet been executed.
+
+⸻
+
+20. Isolation and non-repurposing boundary
+
+The experimental implementation should remain isolated from operational infrastructure.
+
+Initial development constraints:
+
+* Synthetic topology only.
+* Fictional component identifiers.
+* Simulated resource flows.
+* No production credentials.
+* No live network discovery.
+* No external infrastructure enumeration.
+* No operational vulnerability ranking.
+* No automated remediation.
+* No deployment or operational integration.
+* No runtime network access.
+* Standard-library-only implementation where feasible.
+
+The purpose of the initial implementation is to investigate representational adequacy, functional relationships, resource accounting and measurement validity.
+
+These restrictions are proposed experimental safeguards. They do not independently guarantee that a released artifact cannot be repurposed.
+
+⸻
+
+21. Unresolved design questions
+
+Q01 — Registry boundary
+
+Is the registry intended to represent the internet alone, or the wider coupled system that sustains internet functionality?
+
+The wider boundary would include energy generation, water, mineral extraction, manufacturing, transportation, repair, knowledge transmission and material recovery.
+
+Q02 — Ecological representation
+
+Are forest mechanisms being used for descriptive classification, functional discovery, independent comparison, or all three?
+
+These uses should remain distinguishable.
+
+Q03 — Functional unit
+
+What constitutes the smallest registrable functional unit?
+
+Candidate units include physical components, processes, relationships, transformations and condition-dependent assemblies.
+
+Q04 — Time
+
+Which temporal resolutions are necessary to preserve fast operational changes, intermittent functionality and multidecade material lifecycles?
+
+Q05 — Contribution
+
+How should contributions to different parts of the system be measured without collapsing them into a single externally imposed objective?
+
+Q06 — Resource recovery
+
+What establishes successful recovery: recovered material, restored functionality, reduced resource demand, increased resilience, or another independently declared criterion?
+
+Q07 — Reciprocity
+
+Can the registry represent indirect and delayed contributions that sustain coupled system conditions without requiring bilateral exchange?
+
+Q08 — Representation fidelity
+
+Which ecological structures cannot currently be translated into the proposed engineering ontology without information loss?
+
+Q09 — Decision authority
+
+Who declares the functional objective and authorizes a proposed transformation?
+
+Observation and classification should not silently confer decision authority.
+
+Q10 — Experimental release
+
+What artifact distribution and access boundaries are necessary to preserve the intended isolated research conditions?
+
+These questions remain open pending project-owner clarification.
+
+⸻
+
+22. Proposed development sequence
+
+Phase A — Preservation
+
+Preserve the original plan and DeepSeek proposal independently.
+
+Record provenance, versions and source boundaries.
+
+Do not silently merge competing terminology.
+
+Phase B — Correspondence
+
+Construct the ecological and engineering correspondence ledger.
+
+Identify retained structures, translation losses and unresolved relationships.
+
+Phase C — Representation
+
+Develop the temporal relational registry and explicit dependency geometries.
+
+Separate observed conditions from proposed actions.
+
+Phase D — Instrumentation
+
+Add resource, contribution, evidence and transformation ledgers.
+
+Register observation coverage and blind channels.
+
+Phase E — Synthetic verification
+
+Construct the twenty known-answer fixtures.
+
+Measure detection, false classification, correct abstention and representation loss.
+
+Phase F — Differential review
+
+Compare independent reviewer interpretations.
+
+Treat discrepancies as investigative signals.
+
+Generate discriminating observations before resolving incompatible classifications.
+
+Phase G — Revision
+
+Revise the proposed architecture according to demonstrated experimental results.
+
+Preserve the original records and revision lineage.
+
+⸻
+
+23. Final assessment
+
+DeepSeek’s contribution is substantial as an engineering inventory and dependency-management proposal.
+
+Its faceted ontology, relationship graph, provenance records and lifecycle distinctions provide useful foundations.
+
+The proposed extensions address a different layer of functionality: preserving changing relationships, ecological mechanisms, resource transformations, contingency contributions and observation limitations.
+
+The distinction between the three architectural levels is:
+
+Inventory: What exists?
+
+Dependency graph: What connects, and under which conditions?
+
+Functional ecological registry: What is being sustained, through which relationships, under which conditions, at what resource expenditure, and what becomes possible when those relationships change?
+
+The third level should not erase the first two.
+
+The research opportunity is to investigate what additional capability becomes available when ecological and engineering representations remain independently intact and are allowed to contribute complementary functional structures.
+
+⸻
+
+24. Reviewer attestation
+
+reviewer: GPT-6.2
+source_deepseek_proposal: AVAILABLE
+source_original_markdown: NOT_ACCESSED
+review_type: CONCEPTUAL_TECHNICAL_AUDIT
+external_verification: NOT_PERFORMED
+experimental_execution: NOT_PERFORMED
+implementation_validation: NOT_PERFORMED
+repository_modification: NONE
+operational_discovery: NONE
+findings_registered: 13
+synthetic_tests_proposed: 20
+open_design_questions: 10
+original_source_comparison: PENDING
+project_owner_acceptance: PENDING
+
+The reviewer independently proposed the temporal graph representation, additional classification axes, physical accounting structure, transformation lineage, evidence ledger, experimental boundaries and synthetic test register.
+
+These additions have not been authorized as project specifications.
+
+The original review has also been extended with explicit lifecycle-state separation and transformation-lineage findings.
+
+All proposed ecological-engineering correspondences remain unverified.
+
+End of review.

@@ -1,0 +1,448 @@
+Segmented Plan, organized Stages of implementation, and audit plan for new repo around : Forest-system label Internet equivalent What it does
+Bedrock & soil Physical substrate: fiber, copper, radio spectrum, power, data centers, conduit, exchange buildings The material base everything depends on
+Roots Last-mile/access networks: home broadband, mobile access, local loops Connects individual endpoints into the system
+Mycorrhizal network Routing and peering: IP routing, BGP, DNS resolution, interconnection Moves and directs resources between parts
+Tree trunks Core backbone: long-haul fiber, core routers/switches, IXPs High-capacity transport between regions
+Branches ISPs, content networks, edge networks, cloud regions Distribute connectivity outward
+Leaves & canopy Applications and content: web, video, social, email, APIs What users actually see and consume
+Sap & nutrient flow Packets and data streams The moving resource
+Understory Local networks, edge devices, IoT, home routers Dense lower-level activity feeding the canopy
+Wildlife Users, devices, bots, software agents Actors that consume, produce, and move data
+Fungi & decomposers Caches, CDNs, DNS resolvers, garbage collection, backup systems Recycle, store, and redistribute resources efficiently
+Seed bank Archives, backups, caches, replicated content Resilience and regrowth after loss
+Firebreaks Firewalls, segmentation, access controls, sandboxing Limit spread of damage
+Pests & fire Malware, DDoS, outages, congestion, failures Disturbances that stress the system
+Weather & climate Traffic patterns, demand spikes, policy/economic conditions Background forces shaping behavior
+Rangers & forest management Standards bodies, regulators, operators, governance Rules, maintenance, and coordination
+Biodiversity Protocol/service/provider diversity Redundancy and resilience
+
+Yes. Let’s assemble it as a faceted registry/ontology, not just a metaphor. The forest gives us role names; engineering needs identifiers, relationships, lifecycle, provenance, and evidence. The key rule: a piece can have multiple roles, so don’t force one label per piece. Classify every piece along several axes.
+
+1. The core classification axes
+
+Every “piece or part” gets a stable ID and is classified by:
+
+1. Entity kind — physical / logical / organizational / human / data
+2. Forest role — soil, roots, mycorrhizae, trunk, canopy, wildlife, fungi, seed bank, firebreak, ranger, decomposer, disturbance
+3. Internet layer — substrate, access, transport, naming/routing, compute/storage, application, governance, security
+4. Lifecycle state — planned, active, degraded, decommissioning, recycled/repurposed, archived, disposed
+5. Provenance/custody — origin, owner, operator, supplier, configuration history, certificates, SBOM, attestations
+6. Recyclability — reuse, repair, refurbish, recycle, recover, dispose, or logical retire
+
+That last one matters: recyclability is a facet, not a category. A router is physical recyclable; a DNS zone is logically retireable; a dataset is archive/delete/retain; a credential is revocable.
+
+2. The labeled pieces
+
+Forest label Internet category Examples Track for provenance/audit Recycling/decommission
+Bedrock & soil Physical substrate Fiber, conduit, spectrum, power, facilities, rights-of-way Location, owner, permits, capacity, maintenance history Reuse conduit/fiber; reassign spectrum; recover facilities
+Roots Access networks Last-mile broadband, mobile RAN, local loops, home routers Subscriber/topology records, supplier, firmware, config Refurbish CPE; revoke credentials; retire loops
+Mycorrhizae Routing, peering, naming BGP, DNS, IXPs, registries, RPKI ASNs, prefixes, zones, route origins, certificates Withdraw routes; release IP/ASN; archive zones
+Trunks Backbone/core Long-haul fiber, core routers, optical systems Path diversity, capacity, config hashes, dependencies Refurbish routers; reuse fiber; migrate traffic
+Genetic code Protocols, standards, schemas TCP/IP, HTTP, DNS, APIs, data models Version, owner, change history, compatibility Deprecate versions; migrate services
+Wood/tissue Compute and storage Servers, cloud instances, storage arrays, databases Asset IDs, SBOM, data classification, patch level Wipe/reuse/recycle hardware; archive/delete data
+Canopy/leaves Applications and content Web, video, social, email, APIs Service owner, release artifacts, dependencies, keys Retire service; revoke keys; archive content
+Understory Edge/IoT/local networks Sensors, devices, LANs, home networks Device identity, firmware, patch level Refurbish, wipe, dispose
+Wildlife Users, devices, agents People, phones, bots, software agents Identity, access logs, behavior, consent Revoke accounts; retire devices
+Fungi/decomposers Caches, CDNs, resolvers, queues CDN, DNS cache, message queues, garbage collection Cache keys, TTL, purge logs, replication state Purge/expire; recycle capacity
+Seed bank Backups, archives, replicas Backups, object replicas, cold storage Retention, integrity, restore tests Expire/delete; recycle media
+Firebreaks Security controls Firewalls, segmentation, IAM, sandboxes Policy IDs, logs, attestations Revoke rules/keys; remove access
+Pests & fire Disturbances Malware, DDoS, outages, congestion Incident IDs, root cause, blast radius Quarantine; clean up; restore
+Rangers Governance/operations Standards bodies, regulators, NOCs, auditors Authority, policy, audit trail Sunset policies; reassign authority
+Decomposers/recycling chain Waste and retirement E-waste, decommissioned gear, retired logical assets Chain of custody, certificates, data-wipe proof Reuse, repair, recycle, recover, dispose
+
+3. The relationship vocabulary
+
+Labels alone won’t tell you how pieces interrelate. You need a graph with predicates like:
+
+· contains
+· connects_to
+· depends_on
+· routes_to
+· resolves
+· serves
+· caches
+· replicates
+· backs_up
+· controls
+· monitors
+· supplies
+· owns / operates
+· audits
+· decommissions
+
+Then a DNS zone resolves names; a CDN caches content; a router routes_to a prefix; a service depends_on a database; a backup backs_up a dataset; a firewall controls traffic.
+
+4. Provenance and audit model
+
+For each piece, record:
+
+· stable ID and type
+· owner, operator, supplier, jurisdiction
+· origin and custody chain
+· configuration hash and version
+· software SBOM or hardware asset record
+· certificates, keys, credentials
+· dependencies and dependents
+· lifecycle events and evidence references
+· last verified date and auditor
+
+Provenance answers: where did this come from, who touched it, what does it depend on, and what evidence proves it?
+Audit answers: is the label still true, are the relationships still valid, is the lifecycle state correct, and can we prove it?
+
+5. Recycling logic
+
+For physical pieces: classify as reuse, repair, refurbish, recycle, recover, dispose.
+For logical pieces: classify as retire, revoke, withdraw, purge, archive, migrate, release identifier.
+For data: classify as retain, archive, delete, anonymize.
+
+A decommission checklist should include: remove DNS, withdraw routes, revoke certs/keys, update inventory, purge caches, archive or wipe data, release IP/ASN, update dependency graph, and record evidence.
+
+6. Minimal record schema
+
+```text
+ID:
+entity_kind: physical | logical | organizational | human | data
+forest_role: soil | roots | mycorrhizae | trunk | genetic_code | wood |
+             canopy | understory | wildlife | fungi | seed_bank |
+             firebreak | ranger | decomposer | disturbance
+layer: substrate | access | transport | naming | compute | storage |
+       application | governance | security
+owner:
+operator:
+supplier:
+location/jurisdiction:
+dependencies: []
+interfaces: []
+provenance: {origin, custody_chain, config_hash, sbom, certs, attestations}
+lifecycle: planned | active | degraded | decommissioning | recycled | archived | disposed
+recyclability: reuse | repair | refurbish | recycle | recover | dispose | logical_retire
+audit: {last_verified, evidence_refs}
+```
+
+7. The engineering workflow
+
+1. Inventory every physical, logical, and organizational piece.
+2. Classify it using the facets above.
+3. Graph dependencies and relationships.
+4. Attach provenance and evidence.
+5. Assign lifecycle and recycling rules.
+6. Audit continuously for drift and stale labels.
+7. Decommission through a checklist with proof.
+
+So the “whole thing” is: a faceted Internet Forest Registry — forest role names for human understanding, engineering facets for sorting, a relationship graph for interrelation, and provenance/audit records for trust. That gives you the categories needed to know what you’re looking at, what depends on what, what can be recycled, and what can be proven.
+
+Yes. Legacy is the hard part because it’s the part of the forest that grew around the survey markers—patched, coppiced, feral, and standing dead. The forest registry only works if you can find the legacy pieces and prove their interconnections. So we need a legacy discovery and mapping layer on top of the registry.
+
+Here’s how to find, classify, map, and register legacy systems.
+
+1. Name the legacy condition
+
+Add these as forest-role subtypes in the registry:
+
+Legacy label Meaning Engineering sign
+Coppice Cut and regrown repeatedly; patched over and over Many config layers, undocumented changes, “don’t touch” reputation
+Snag Standing dead but still depended on EOL hardware/software still serving traffic
+Feral Escaped cultivation; undocumented and running wild Shadow IT, unknown owners, no CMDB entry
+Necrotic tissue Dead tissue still attached to a living system Orphaned services, stale DNS, abandoned APIs
+Invasive species Spread beyond intended boundary Uncontrolled replication, sprawl, duplicate services
+Heart rot Internal decay hidden by a healthy exterior Unpatched internals, default creds, expired certs under a working front end
+Ranger-less No owner, no monitoring, no maintenance No alerts, no on-call, no documentation
+
+2. Discovery methods: passive, active, organizational
+
+Legacy is found in three complementary ways. Use all three; each finds what the others miss.
+
+A. Passive discovery — what the network already tells you
+
+You don’t scan; you listen.
+
+· Flow records (NetFlow, sFlow, IPFIX): who talks to whom, how much, how often
+· DNS logs: zones resolving, stale records, names pointing to dead hosts
+· DHCP/ARP/NDP logs: devices appearing, leases, MAC vendors
+· Routing tables: BGP adjacencies, OSPF neighbors, static routes to nowhere
+· Certificate Transparency logs: certs issued for your domains, including forgotten subdomains
+· WHOIS/RIR records: IP and ASN allocations, including legacy allocations
+· Email headers: mail servers, relays, SPF/DKIM records
+· Syslog/SNMP traps: devices announcing themselves
+· mDNS/LLMNR/NetBIOS broadcasts: local devices chattering
+· CDP/LLDP: directly connected neighbors
+· TLS handshake logs: what clients are connecting to, with what cipher suites (old ciphers = old clients)
+· Load balancer/proxy logs: backends being called, including undocumented ones
+· Cloud provider inventory APIs: instances, buckets, functions, keys
+
+Passive discovery is best for snags and feral systems—things still running but not in the inventory.
+
+B. Active discovery — what you go find
+
+You probe deliberately, within policy and scope.
+
+· Port scanning and service fingerprinting (nmap, masscan): what’s listening, what version
+· Banner grabbing: SSH, FTP, SMTP, Telnet banners reveal age
+· SNMP walks: device inventories, interface lists, uptime
+· API enumeration: OpenAPI/Swagger discovery, endpoint crawling
+· Web crawling and content discovery: forgotten apps, admin panels
+· TLS scanning: certificate age, protocol version, cipher suites
+· ICMP sweeps and traceroute: topology and reachability
+· Configuration parsing: pull configs from routers, switches, firewalls, servers; diff against baselines
+· Package/firmware inventory: installed versions vs. vendor EOL lists
+· Cloud resource enumeration: all accounts, all regions, all services
+
+Active discovery is best for coppice and heart rot—things that look healthy outside but are layered and decayed inside.
+
+C. Organizational discovery — what people know
+
+Legacy often lives in tribal knowledge, not telemetry.
+
+· Procurement and invoice records: what was bought, when, from whom
+· Vendor contracts and support agreements: what’s still supported
+· Asset databases and CMDBs: what’s recorded (and what’s missing)
+· Ticket systems: what breaks repeatedly, what’s “known flaky”
+· Change management logs: what was patched, what was skipped
+· Email archives and wikis: undocumented runbooks, “temporary” fixes
+· Departure/knowledge-transfer docs: what left with people
+· Physical walkthroughs: what’s in the closet, the lab, the closet-lab
+· Interviews: “what would break if we turned this off?”
+
+Organizational discovery is best for feral and ranger-less systems—things nobody registered but somebody remembers.
+
+3. Legacy red flags: how to search and find
+
+These are the search predicates. Run them as queries against your registry and discovery data.
+
+Red flag Search/query
+Unsupported OS/firmware Installed version vs. vendor EOL database
+Expired or expiring certs Certificate inventory, expiry < 90 days
+Default credentials Config scan for known defaults
+Ancient protocols Telnet, FTP, SMBv1, SNMPv1, SSLv3, TLS 1.0/1.1
+No patch in N days Last patch date > threshold
+No owner Registry field empty
+No monitoring No alerts, no dashboards, no on-call
+Single point of failure Dependency graph: node with no redundancy
+Undocumented config Config hash not in baseline
+Stale DNS Record points to dead host
+Orphaned service No dependents, no traffic
+Duplicate service Multiple instances of same function
+Shadow IT Traffic to/from unregistered asset
+“Don’t touch” reputation Interview/ticket keyword
+Running on someone’s desk Physical location = office
+No backup Backup inventory missing asset
+Legacy IP/ASN allocation RIR records predating current policy
+
+4. The interconnection map (“org chart”)
+
+This is the piece nobody has. Build it as a dependency graph, not a hierarchy. Hierarchy lies; graphs tell the truth.
+
+Nodes
+
+Every registered piece from the forest registry: physical, logical, organizational, human, data.
+
+Edges (predicates)
+
+· connects_to (network adjacency)
+· depends_on (service dependency)
+· routes_to (routing)
+· resolves (DNS)
+· serves (application to user)
+· caches (CDN/cache)
+· replicates (backup/replica)
+· controls (firewall/IAM)
+· monitors (observability)
+· owns / operates (custody)
+· supplies (vendor)
+· audits (governance)
+
+How to build it
+
+1. Start with flow data: who talks to whom. This gives you the real graph, not the intended one.
+2. Layer DNS: what names resolve to what.
+3. Layer routing: what paths exist.
+4. Layer config: what devices declare as neighbors and dependencies.
+5. Layer organizational data: who owns what.
+6. Reconcile: where flow disagrees with config, you’ve found legacy or drift.
+7. Visualize: cluster by function, color by lifecycle state, flag legacy subtypes.
+
+The output is the interconnection chart—a graph where every edge has provenance and every node has a lifecycle state. Legacy shows up as:
+
+· nodes with no owner (feral)
+· nodes with many undocumented edges (coppice)
+· nodes with no redundancy (snag)
+· nodes with dead dependents (necrotic)
+
+5. Registering legacy in the forest registry
+
+Extend the record schema with legacy fields:
+
+```text
+legacy:
+  subtype: coppice | snag | feral | necrotic | invasive | heart_rot | ranger_less
+  discovery_method: passive | active | organizational
+  discovered_date:
+  evidence_refs: []
+  last_patch_date:
+  vendor_eol_date:
+  patch_priority: critical | high | medium | low
+  remediation: patch | replace | isolate | retire | register_only
+  risk_if_untouched:
+  dependencies_affected: []
+```
+
+6. Prioritization: what to patch first
+
+Not all legacy is equal. Rank by:
+
+1. Blast radius — how many dependents fail if this breaks
+2. Exposure — internet-facing vs. internal
+3. Exploitability — known CVEs, default creds, ancient protocols
+4. Uniqueness — single point of failure
+5. Ownerlessness — no one to fix it
+6. Data sensitivity — what it touches
+7. Patch availability — can it be fixed, or only replaced?
+
+A simple score: priority = blast_radius × exposure × exploitability × (1 + ownerless). Patch critical first; register-only the rest so they’re at least visible.
+
+7. The workflow, end to end
+
+1. Listen (passive discovery) — build the real traffic graph
+2. Probe (active discovery) — fill in versions, configs, certs
+3. Ask (organizational discovery) — find what telemetry misses
+4. Flag (red-flag queries) — identify legacy subtypes
+5. Graph (interconnection map) — nodes, edges, provenance
+6. Register (forest registry + legacy fields) — make it visible
+7. Prioritize (blast radius × exposure × exploitability)
+8. Remediate (patch / replace / isolate / retire)
+9. Audit (continuous re-discovery) — legacy regrows; keep listening
+
+The key insight: legacy is not a category you assign once; it’s a state you detect continuously. The forest registry gives you the labels; the discovery layer gives you the evidence; the interconnection graph gives you the org chart; and the audit loop keeps it honest. That’s how you find the coppice, the snags, and the feral systems before they break on a tangent nobody mapped.
+
+Yes. That’s the payoff: the graph gives you trees on demand, and the trees let you ask the three questions that matter:
+
+1. What does this piece actually depend on? (as-built)
+2. What does it need to depend on? (as-required)
+3. What is it depending on that it shouldn’t? (vestigial, accidental, harmful)
+
+The trick is that a dependency tree is a derived view of the graph, not a replacement for it. Trees lose shared dependencies and cycles, so you keep the graph as ground truth and derive trees per node for analysis.
+
+1. Derive the trees
+
+For any node, derive three trees:
+
+· Dependency tree (down) — what this piece needs to function: depends_on, routes_to, resolves, supplies
+· Dependent tree (up) — what needs this piece: reverse edges
+· Critical path tree — the longest/heaviest chain from this node to a leaf, weighted by blast radius
+
+Each tree edge carries the predicate and the evidence (flow record, config line, DNS record, contract). An edge without evidence is a hypothesis, not a dependency.
+
+2. Classify every edge by necessity
+
+This is the core move. Each dependency gets one of five labels:
+
+Necessity label Meaning Test
+Required Service fails or breaches SLA without it Remove in staging → breaks
+Optional Degrades gracefully without it Remove → still works, lower quality
+Vestigial No longer used, still connected No traffic, no config reference, no one knows why
+Accidental Works by coincidence, not design No declared dependency; traffic happens to flow
+Harmful Creates risk without benefit Adds attack surface, SPOF, or coupling with no function
+
+The forest labels map onto this:
+
+· Required + healthy = living root
+· Required + fragile = snag holding up a branch
+· Vestigial = necrotic tissue
+· Accidental = feral growth
+· Harmful = invasive species / heart rot
+
+3. Compare three views
+
+For each node, you now have three dependency sets:
+
+· As-built — what the graph shows (flow, config, DNS)
+· As-intended — what architecture docs / design say
+· As-required — what the service actually needs to meet its defined function/SLA
+
+The gaps are the work:
+
+Gap Diagnosis
+Built but not intended Shadow IT, drift, undocumented coupling
+Intended but not built Missing dependency, hidden fragility
+Built but not required Vestigial or accidental — candidate for removal
+Required but not built Latent failure waiting to happen
+Required but harmful Needs replacement or isolation
+
+4. Analysis patterns to run on the trees
+
+Once you have trees per node, query for:
+
+· Single points of failure — node with high fan-in (many dependents), no redundancy
+· Critical path — longest dependency chain; the thing that determines recovery time
+· Cycles — circular dependencies; these are almost always accidental or legacy
+· Orphans — nodes with no dependents and no traffic (necrotic)
+· Excess fan-out — node depending on many things it doesn’t need (coppice)
+· Deep chains — long transitive dependencies; each hop is a failure point
+· Shared leaves — many services depending on one unowned thing (ranger-less risk)
+· Cross-boundary edges — dependencies crossing org/jurisdiction/trust boundaries
+
+5. Decision framework per dependency
+
+For each edge, decide:
+
+Decision When
+Keep Required, healthy, owned
+Strengthen Required, fragile (add redundancy, monitoring, ownership)
+Remove Vestigial or accidental
+Replace Required but legacy/harmful
+Isolate Harmful but temporarily required (segment, firewall, wrap)
+Document Required but implicit/undocumented
+Register No owner; assign custody before anything else
+
+6. The practical test for “needed vs not”
+
+You can’t know necessity from the graph alone. You need elimination testing:
+
+1. Traffic test — is the edge actually used? (flow records, DNS queries, logs)
+2. Config test — is the dependency declared anywhere? (configs, manifests, IaC)
+3. Knowledge test — does any human or doc explain why it exists?
+4. Removal test — can you remove it in staging and observe what breaks?
+5. SLA test — does the service still meet its defined function without it?
+
+An edge that fails traffic + config + knowledge tests is a removal candidate. An edge that passes traffic but fails config + knowledge is accidental—it works, but nobody designed it, so it’s fragile.
+
+7. Output: the dependency ledger
+
+For each node, produce a ledger:
+
+```text
+node: payments-api
+dependencies:
+  - target: auth-service
+    predicate: depends_on
+    necessity: required
+    evidence: [flow, config, SLA]
+    owner: identity-team
+    decision: keep
+  - target: legacy-ldap-01
+    predicate: depends_on
+    necessity: vestigial
+    evidence: [no traffic 90d, no config ref]
+    owner: none
+    decision: remove
+  - target: dns-primary
+    predicate: resolves
+    necessity: required
+    evidence: [config]
+    owner: netops
+    decision: strengthen (add secondary)
+```
+
+That ledger is the thing you can audit, prioritize, and recycle against. The trees give you the shape; the ledger gives you the decisions.
+
+8. The loop
+
+1. Graph — build the real interconnection map
+2. Tree — derive dependency/dependent/critical-path trees per node
+3. Classify — label each edge required / optional / vestigial / accidental / harmful
+4. Compare — as-built vs as-intended vs as-required
+5. Decide — keep / strengthen / remove / replace / isolate / document / register
+6. Act — patch, replace, retire, or register
+7. Re-audit — legacy regrows; re-derive trees continuously
+
+So yes: once you have the dependency graph, you can generate a dependency tree for every piece, and for each edge answer “actual vs needed vs not.” That’s how you turn a tangled forest into something you can prune, recycle, and prove—without cutting a root that was holding up a branch nobody mapped.
