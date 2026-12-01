@@ -12,6 +12,9 @@ This repo is for a faceted registry of Internet and infrastructure pieces. Each 
 | `docs/plan/2026-11-30_plan_perplexity.md` | Segmented plan, implementation stages, audit plan | Perplexity Computer |
 | `REVIEWS/2026-11-30_gpt-6.2_IFR-REVIEW-GPT-01/review.txt` | Outside review, kept exactly as received | GPT-6.2 |
 | `REVIEWS/.../PROVENANCE.md`, `CLAIM_CHECK.md` | Provenance record, and a check of the review's claims against the source | Perplexity Computer |
+| `REVIEWS/2026-11-30_gpt-6.2_IFR-REVIEW-GPT-02/review.txt` | Second outside document: semantic provenance and preservation proposals, kept exactly as received | GPT-6.2 |
+| `REVIEWS/2026-11-30_gpt-6.2_IFR-REVIEW-GPT-02/PROVENANCE.md`, `CLAIM_CHECK.md` | Provenance record, and a check of GPT-02 against the repository, with overlap, discrepancies D1–D4, unsupported assumptions U1–U7, and PR-7 compatibility | Perplexity Computer |
+| `docs/decisions/2026-11-30_owner-response_P0-P7-S5.txt` | The user's decisions on P0, P7 and S5, kept exactly as received | The user (research direction); GPT-6.2 (S5 hybrid recommendation, as the text states) |
 | `READING_NOTES.md` | Dated notes on places where a reader's summary differs from the source | Perplexity Computer |
 | `PREREG/` | Pre-registered checks PR-1 to PR-6, frozen by hash and not yet run | Perplexity Computer |
 | `ADDENDUM.md` | Open work list: preservation, compression and reversibility of legacy pieces, plus Study Aperture tools that apply | Requested by the user; written by Perplexity Computer |
@@ -20,7 +23,7 @@ This repo is for a faceted registry of Internet and infrastructure pieces. Each 
 | `RESULTS/` | `PR-1_impl-check_2026-11-30/`: implementation check PASS (amended), controls caught | Perplexity Computer |
 | `CORRECTIONS/` | Dated notes beside the original claims. Originals are never overwritten | Perplexity Computer |
 
-`HASHES.sha256` pins the three files kept exactly as received and the six filed pre-registrations. CI runs `sha256sum -c HASHES.sha256` and fails if any of them changes.
+`HASHES.sha256` pins the files kept exactly as received (five as of the GPT-02 intake) and the six filed pre-registrations. CI runs `sha256sum -c HASHES.sha256` and fails if any of them changes.
 
 ## What this repo does not yet establish
 

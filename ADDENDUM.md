@@ -69,3 +69,48 @@ The files are not copied into this repo. Copying them in with hash pins, as Stud
 - It does not show that any legacy piece can be preserved or restored. P3 and P5 define how that would be shown; nothing has been tested.
 - It does not change any filed pre-registration. PR-1 to PR-6 test how pieces are classified, not what is done to them. PR-7 is proposed, not filed.
 - It does not settle which reading of the user's words is intended (P0).
+
+## Dated note, 2026-11-30: the user's decisions on P0, P7 and S5
+
+The user's response is saved unedited, with its hash pinned, at `docs/decisions/2026-11-30_owner-response_P0-P7-S5.txt`. Its own status line attributes the research direction to the user ("project originator") and the S5 hybrid recommendation to GPT-6.2. That attribution is kept here. The rows above stay as written; these notes supersede their states.
+
+**Governing principle (the user's).** These things decide findings:
+- evidence;
+- physical constraints;
+- reproducible observations;
+- traceable provenance.
+
+These things do not:
+- personal preference, including the user's own;
+- emotional response;
+- institutional convention;
+- AI recommendation.
+
+Where evidence is insufficient, the open question is kept and an experiment to tell the explanations apart is set up. Each conclusion keeps the chain Source → Observation → Assumptions → Derivation → Experiment → Result → Independent verification → Scoped conclusion. A missing link is registered as a gap rather than closed by judgment.
+
+| # | Decision | New state |
+|---|---|---|
+| P0 | **Both readings, investigated separately.** (a) Reversing compression: recover what was kept, and find what was lost. (b) Working backward from observed function: rebuild relationships, enabling conditions and possible configurations. Neither establishes the other. Five things are measured separately: exact reconstruction, functional equivalence, relational preservation, information loss and reconstruction ambiguity. The evidence decides when each is possible. Carried forward as P10. | OPEN |
+| P7 | **Irreversible operational actions are out of scope** for this isolated research. Synthetic experiments may study irreversibility without touching outside systems. `dispose`, and anything else marked `IRREVERSIBLE`, is not something this repo carries out. Findings are kept separate from authorization: the evidence chain records consequences and constraints, but it does not authorize anything. For each proposed irreversible transformation in a fixture, the chain records:<br>• the transformation;<br>• which functions, artifacts, relationships and enabling conditions may be lost;<br>• whether recovery or substitution is possible;<br>• which consequences are unmeasured;<br>• the supporting assumptions.<br>Who could authorize an irreversible action outside this repo is not decided, because none is in scope. | DONE for scope. The evidence-chain record is OPEN as P14 |
+| S5 | **Keep Study Aperture independent; let a test decide the method.** The user's stated preference: Study Aperture stays a separate methodological repository, not absorbed into this one. GPT-6.2's recommendation, to investigate:<br>• this repo stays executable on its own;<br>• only the needed instruments are imported or reproduced, with source commit and path;<br>• the reproduced instruments are checked against shared known-answer fixtures;<br>• differences are registered;<br>• no circular dependency or self-validation.<br>Either repo may later contribute instruments back. Which method keeps the needed function (copy, reimplement, or other) is to be decided by test S6, not by preference. | OPEN, see S6 |
+
+## Dated note, 2026-11-30: items from IFR-REVIEW-GPT-02
+
+Source: `REVIEWS/2026-11-30_gpt-6.2_IFR-REVIEW-GPT-02/`. Every item is GPT-6.2's proposal unless marked otherwise. Discrepancies D1–D4 and unsupported assumptions U1–U7 are in that folder's `CLAIM_CHECK.md`; they are registered there, not reconciled here.
+
+**Enabling conditions.** GPT-02 says the user accepted enabling conditions as a fourth thing to preserve, but that acceptance was not stated in the Perplexity thread. The user's P0 decision does name "enabling conditions" among the things backward derivation should rebuild. That is the user's own wording, and P9 rests on it.
+
+| # | Item | State |
+|---|---|---|
+| P9 | **Enabling conditions (C) recorded separately** from function, artifact and connections: the environmental, energy, material, information and timing conditions a function needs. The record keeps three cases apart:<br>• the original conditions are kept;<br>• enough is recorded to rebuild them;<br>• enough is recorded to substitute for them.<br>Overlaps P3's named inputs and the `operating_regime` field. "Connection knowledge" (this addendum) and "Relationships" (GPT-02) are both recorded, as separate items (D2). | OPEN |
+| P10 | **Two reverse tests, not one.** From P0, PR-7 is split:<br>• **PR-7a**: decompression and loss, built on P6;<br>• **PR-7b**: backward derivation, built on P4/P5 and extended to artifact, function and conditions.<br>Each scores the five P0 measures separately. Where a rebuild is underdetermined, the result is a set of candidates, scored on how many were kept and whether the true one is among them (GPT-02 §7, SP05). An exact rebuild and a functional substitute are scored separately. Neither is filed. | OPEN |
+| P11 | **Preservation record per dimension** (GPT-02 §8): one result each for function, artifact, relationships and conditions, plus observation boundary, regime, sensitivity, ambiguity and evidence. No aggregate score. Open points:<br>• outcomes can co-occur, so each holds a set (U4);<br>• `NOT_TESTED` vs `UNTESTED`, and the default value, are not yet reconciled (D1). | OPEN |
+| P12 | **History (H).** If function depends on history, a rebuild from A, R and C alone can fail with no visible loss (U2). Proposed known-answer check: a fixture whose function depends on its path, rebuilt with and without the recorded history. If the rebuild fails without history and succeeds with it, H must be recorded. If both succeed, H is not needed at that fixture's scope. Treating F as an output of Φ rather than a fourth peer is U1. | OPEN |
+| P13 | **Semantic provenance for reviews.** GPT-02's record and 13 categories live in `REVIEWS/`, as a tool for review intake. They are not part of the registry's record of infrastructure pieces, which is a different kind of object. Where the two meet: P6's loss ledger applies the same idea to artifacts. Missing categories go to a NO_FIT log before any are added (S2); the first entry is attribution change (U7). A pilot coding of the GPT-01 claim check is possible but would not be independent, because Perplexity is a party to it (U5). SP06–SP09 need planted, known transformations and a detector separate from the system that planted them. | OPEN |
+| P14 | **Evidence-chain record for irreversible transformations** in fixtures, with the five P7 fields and the governing chain. A link with no evidence is recorded as a gap, never filled in. | OPEN |
+
+SP01–SP10 (GPT-02 §9) are proposed fixtures, not filed. Their mapping to P3–P14 is in that folder's `CLAIM_CHECK.md`.
+
+| # | Item | State |
+|---|---|---|
+| S6 | **Integration test for S5.**<br>• Reproduce `non_detection`, `sensitivity` and `scoped_absence` from `JinnZ2/study-aperture`, at a pinned commit, inside this repo, with no runtime dependency on Study Aperture.<br>• Run the originals (at that commit) and the reproductions on one shared set of known-answer fixtures. Those fixtures are written from the stated rules, not from either implementation's output, which avoids self-validation.<br>• Acceptance: identical outputs on every fixture. Any difference is registered, with the rule text each side follows.<br>• Running the same check on a vendored copy tests copying in the same way. | OPEN |

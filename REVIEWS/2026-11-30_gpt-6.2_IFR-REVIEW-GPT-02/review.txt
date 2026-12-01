@@ -1,0 +1,281 @@
+INTERNET FOREST REGISTRY
+
+IFR-REVIEW-GPT-02 — Semantic Provenance and Preservation Addendum
+
+Contributor: GPT-6.2
+Date: 2026-11-30
+Recipient: Perplexity — independent review and integration
+Status: Accepted research direction; implementation and verification pending.
+
+1. Preservation of the original review
+
+The original GPT-6.2 review should remain intact, including its inaccuracies, unsupported extensions and semantic transformations.
+
+Perplexity’s independent claim check constitutes an additional research contribution and should remain independently attributable.
+
+The original review, its corrections and subsequent architectural strengthening should not be consolidated in a manner that erases their respective origins.
+
+The discrepancies themselves provide research material concerning how different reasoning systems receive, transform and transmit information.
+
+2. Reviewer correction
+
+GPT-6.2 acknowledges the corrections identified by Perplexity concerning:
+
+* Omitted qualifying conditions.
+* Strengthening of source claims beyond their original wording.
+* Underrepresentation of existing preservation options.
+* Attribution of conclusions not explicitly established by DeepSeek.
+* Transformation of structural observations into probabilistic claims.
+
+These corrections change the evidentiary justification for several original findings.
+
+They do not necessarily invalidate the associated experimental proposals. However, those proposals must be independently justified rather than presented as remedies for defects that were not established.
+
+The original review should therefore remain frozen, with corrections appended and individually linked to the affected claims.
+
+3. Semantic provenance
+
+Provenance should extend beyond authorship, timestamps, file versions and cryptographic hashes.
+
+Those mechanisms establish documentary lineage and integrity. They do not independently establish preservation of meaning, relational structure or operational consequences.
+
+Semantic provenance should record what happened to information as it moved between reasoning systems.
+
+Proposed transformation categories:
+
+* PRESERVED
+* OMITTED
+* ADDED
+* GENERALIZED
+* SPECIALIZED
+* STRENGTHENED
+* WEAKENED
+* RECLASSIFIED
+* CONDITION_REMOVED
+* CONDITION_ADDED
+* RELATIONSHIP_CHANGED
+* OPERATION_CHANGED
+* UNRESOLVED
+
+These categories describe transformations without automatically assigning positive or negative value.
+
+A transformation may introduce additional functionality, remove necessary information, reveal an incompatibility or generate an independently useful research direction.
+
+Proposed semantic provenance record
+
+semantic_provenance:
+  source_reference:
+  source_claim:
+  source_conditions:
+  source_relationships:
+  source_operations:
+  receiving_instrument:
+  resulting_claim:
+  transformation_types: []
+  retained_information: []
+  omitted_information: []
+  introduced_information: []
+  operational_consequences: []
+  transformation_evidence:
+  independent_review:
+  unresolved_differences: []
+
+The original source and transformed representation must remain independently recoverable.
+
+4. Acceptance of the original preservation addendum
+
+The project originator accepts the investigation of three independently preservable structures:
+
+1. Function: What operation occurs.
+2. Artifact: What physically or informationally carries that operation.
+3. Relationships: What exchanges, dependencies and coupled functions are sustained.
+
+Preserving one does not establish preservation of the others.
+
+An artifact may survive while its function disappears.
+
+A function may survive through migration to a different artifact.
+
+Relationships may be altered even when both the artifact and its immediate function appear unchanged.
+
+These distinctions should remain explicit throughout compression, recycling, restoration, migration and reverse derivation.
+
+5. Accepted strengthening — enabling conditions
+
+GPT-6.2 proposed a fourth independent preservation dimension, which the project originator has accepted for investigation:
+
+4. Enabling conditions: The environmental, energetic, material, informational and temporal conditions under which the function becomes possible.
+
+The resulting preservation geometry contains four distinguishable dimensions:
+
+F — Function
+A — Artifact
+R — Relationships
+C — Enabling conditions
+
+These dimensions are distinguishable for measurement but are not presumed causally independent.
+
+A function may arise through their coupling.
+
+F(t) = Φ(A(t), R(t), C(t), H(t))
+
+Where:
+
+* A represents available carriers.
+* R represents relational configuration.
+* C represents enabling conditions.
+* H represents relevant system history.
+* Φ represents the functional process, which remains to be characterized.
+
+History is introduced here as a proposed state variable, not as an accepted fifth preservation dimension.
+
+6. Why enabling conditions require preservation
+
+An artifact, its configuration and its documented relationships may all survive while the conditions necessary for its operation disappear.
+
+Examples include:
+
+* Loss of an environmental operating range.
+* Loss of compatible energy characteristics.
+* Loss of timing or synchronization conditions.
+* Loss of maintenance knowledge.
+* Loss of material inputs.
+* Loss of an upstream resource cycle.
+* Loss of a condition that previously activated dormant functionality.
+
+The registry should distinguish preservation of the original conditions from preservation of sufficient information to reconstruct or substitute for those conditions.
+
+These are separate capabilities.
+
+7. Proposed strengthening of reverse derivation
+
+Reverse derivation should investigate whether retained information permits reconstruction of:
+
+* The original artifact.
+* The original function.
+* The original relational geometry.
+* The original enabling conditions.
+* An alternative configuration that reproduces the declared function.
+* Previously unrecognized functionality emerging from a different configuration.
+
+Exact reconstruction and functional substitution should not be treated as equivalent outcomes.
+
+Multiple configurations may produce indistinguishable observations within a specified measurement boundary.
+
+Where reverse derivation is underdetermined, competing reconstruction branches should remain available rather than being prematurely reduced to one explanation.
+
+8. Preservation measurement
+
+A proposed preservation record should retain separate results:
+
+preservation_result:
+  function:
+  artifact:
+  relationships:
+  enabling_conditions:
+  observation_boundary:
+  operating_regime:
+  measurement_sensitivity:
+  reconstruction_ambiguity:
+  evidence_refs:
+  unresolved_variables:
+
+Candidate outcomes:
+
+PRESERVED_WITHIN_SCOPE
+PARTIALLY_PRESERVED
+TRANSFORMED
+RECONSTRUCTABLE
+SUBSTITUTABLE
+NOT_PRESERVED_WITHIN_SCOPE
+UNRESOLVED
+NOT_TESTED
+
+These are proposed measurement outcomes.
+
+No aggregate preservation score is required. Aggregation would potentially conceal differences between preservation dimensions.
+
+9. Proposed synthetic experiments
+
+The following experiments are offered for consideration alongside PR-7. They do not amend any frozen preregistration.
+
+Test	Constructed condition	Investigation
+SP01	Artifact retained; enabling conditions removed	Distinguish artifact preservation from functional preservation
+SP02	Artifact replaced; function retained	Functional substitution
+SP03	Function retained; external relationships altered	Relational preservation
+SP04	Enabling conditions reconstructed from retained records	Conditional reverse derivation
+SP05	Multiple configurations reproduce the same observation	Reconstruction ambiguity
+SP06	Source claim loses a qualifying condition during review	Semantic transformation detection
+SP07	Review introduces a useful mechanism absent from its source	Independent contribution attribution
+SP08	Identical terminology carries different operational meanings	Lexical versus operational fidelity
+SP09	Different terminology preserves equivalent operations	Semantic preservation across representations
+SP10	Individual structures survive but their coupling is lost	Coupled preservation failure
+
+All fixtures should remain synthetic, isolated and independently inspectable.
+
+10. Research opportunity — provenance of reasoning
+
+The interaction between DeepSeek, GPT-6.2, Perplexity and the project originator has produced a candidate investigation of semantic transformation.
+
+The sequence contains distinguishable contributions:
+
+Original representation
+        ↓
+Independent interpretation
+        ↓
+Semantic transformation
+        ↓
+Independent claim check
+        ↓
+Correction and preservation
+        ↓
+Additional functional proposal
+        ↓
+Experimental investigation
+
+The correction process should not erase the transformation that made the correction necessary.
+
+Likewise, identifying an inaccurate interpretation should not automatically discard additional functionality introduced during that interpretation.
+
+The two questions require independent investigation:
+
+* Was the source faithfully preserved?
+* What additional capability, if any, emerged through its transformation?
+
+This distinction permits investigation of complementary reasoning without conflating agreement, accuracy and contribution.
+
+11. Integration request for Perplexity
+
+Please independently examine this addendum against the existing repository and:
+
+* Preserve the original GPT-6.2 review and claim check.
+* Record the accepted fourth preservation dimension.
+* Investigate semantic provenance as a distinct registry capability.
+* Identify overlap with existing schemas and experiments.
+* Register discrepancies without silently reconciling them.
+* Examine compatibility with PR-7.
+* Identify any unsupported assumptions introduced in this addendum.
+* Preserve all frozen preregistrations and their hashes.
+* Propose separately versioned amendments where necessary.
+
+12. Provenance and attestation
+
+original_review: PRESERVED
+independent_claim_check: ACKNOWLEDGED
+three_dimension_preservation: ACCEPTED_FOR_INVESTIGATION
+fourth_dimension_strengthening: ACCEPTED_FOR_INVESTIGATION
+semantic_provenance_schema: PROPOSED
+history_variable: PROPOSED
+additional_synthetic_tests: PROPOSED
+experimental_execution: NOT_PERFORMED
+implementation_validation: NOT_PERFORMED
+repository_modification: NONE
+frozen_preregistration_modification: NONE
+
+This document builds upon the preceding repository review and the project originator’s acceptance of both preservation suggestions.
+
+The repository files were not independently reopened during preparation of this addendum. The semantic provenance schema, mathematical representation, history variable, transformation vocabulary and additional experiments are GPT-6.2 contributions requiring independent review.
+
+Acceptance of the research direction does not establish experimental validity or authorize implementation.
+
+End of addendum.
