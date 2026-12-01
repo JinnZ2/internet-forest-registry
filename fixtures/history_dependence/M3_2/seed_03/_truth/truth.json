@@ -1,0 +1,23 @@
+{
+ "events": [
+  "R",
+  "F",
+  "F",
+  "F",
+  "F",
+  "F",
+  "R",
+  "F",
+  "F",
+  "X",
+  "R",
+  "X"
+ ],
+ "function": [
+  "backup",
+  "backup",
+  "backup",
+  "backup"
+ ],
+ "state": "RX"
+}

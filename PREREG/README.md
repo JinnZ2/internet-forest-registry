@@ -23,6 +23,7 @@ Filed 2026-11-30 by Perplexity Computer, on the user's instruction ("File the pr
 | [PR-4](PR-4.md) | Is the keep-or-remove truth table complete and safe once operating regime is included? | Plan A17, A24; review F03, F05, T01, T05 | PR-1 fixtures and a regime simulator |
 | [PR-5](PR-5.md) | How much do priority rankings depend on the formula chosen? | Plan A22; review F09 | Fixtures with risk attributes |
 | [PR-6](PR-6.md) | Can independent labelers apply the role vocabulary and edge fields consistently? | Plan A3–A5, D11; review F05 | Vocabulary pinned by hash (Stage 1) |
+| [PR-8](PR-8.md) | Does rebuilding a piece's function need its history, or is a current state, a count or a recent window enough? Filed 2026-11-30, on the user's instruction to start on P12 | ADDENDUM P12; IFR-REVIEW-GPT-02 §5, CLAIM_CHECK U2 | Its own generator (built after filing) |
 
 ## Where these differ from the plan's summary table
 

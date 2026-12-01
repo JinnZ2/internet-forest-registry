@@ -114,3 +114,27 @@ SP01–SP10 (GPT-02 §9) are proposed fixtures, not filed. Their mapping to P3�
 | # | Item | State |
 |---|---|---|
 | S6 | **Integration test for S5.**<br>• Reproduce `non_detection`, `sensitivity` and `scoped_absence` from `JinnZ2/study-aperture`, at a pinned commit, inside this repo, with no runtime dependency on Study Aperture.<br>• Run the originals (at that commit) and the reproductions on one shared set of known-answer fixtures. Those fixtures are written from the stated rules, not from either implementation's output, which avoids self-validation.<br>• Acceptance: identical outputs on every fixture. Any difference is registered, with the rule text each side follows.<br>• Running the same check on a vendored copy tests copying in the same way. | OPEN |
+
+## Dated note, 2026-11-30: P12 measured
+
+P12 was run as pre-registration `PREREG/PR-8.md`, filed before any code existed. Results are in `RESULTS/PR-8_history_2026-11-30/`. All eight known-answer predictions hold, and both scorer controls pass. At that fixture's scope:
+- **History is needed** for every path-dependent class unless a correct current state is recorded; a correct state is enough in all 150 cases.
+- **Order is needed** for sticky failover and the order register. Counts are enough for the wear counter.
+- **Silent failures happen.** A rebuild that assumed the documented default state was wrong in 67 of 120 path-dependent cases, and 34 of those were not caught by one logged observation.
+- **A never-wrong rebuild exists.** Returning the candidate set from every state was never wrong, at the cost of ambiguity.
+- **Limit of the decision rule as filed.** It reports the sample's minimum record, not the class's. For sticky failover, "last 4 events" is a property of these 30 seeds.
+
+| # | Item | State |
+|---|---|---|
+| P12 | History (H). | MEASURED, at PR-8 scope. The questions PR-8 leaves out stay OPEN: stale states, wrong documented behavior, changing conditions, coupled pieces |
+| P15 | **A rebuild without history or state returns the candidate set, not the default state.** Proposed by Perplexity from the PR-8 results; not decided. Ties to P10 (set-valued scoring) and PREREG rule 6 (an ambiguous answer is not a wrong one) | OPEN |
+
+## Dated note, 2026-11-30: P15 decided
+
+The user, in the Perplexity thread, answered "Yes" to Perplexity's question: "Should a rebuild that has neither history nor state return the set of possible functions by default, instead of assuming the starting state?"
+
+| # | Item | State |
+|---|---|---|
+| P15 | **A rebuild without history or state returns the candidate set, never the default-state guess.** Enforcement:<br>• `ifr/analysis/history_rebuild.py` `rebuild_default()` uses a correct state or full history if one is listed. Otherwise it returns the intersection of the candidate sets from every listed partial record, narrowed by a logged observation if one is listed. Each of those sets contains the truth (PR-8 K1), so the intersection does too.<br>• `tests/test_p15_default.py` checks this on all 150 PR-8 cases, with every combination of records (384 per case). The truth is always in the result, the no-record result equals the full candidate set, and the default-state guess is not an accepted record. | DONE for the PR-8 models. Other models are not covered |
+
+**Exploratory, not pre-registered** (PR-8 fixtures, seeds 0–29). A single logged observation reduced the ambiguous rebuilds without other records from 84 to 53 of 120 path-dependent cases. Mean candidates fell by about half for the order registers (6.70 → 3.53 and 9.00 → 4.73). With all partial records combined, every case was exact. That is no more than the best single partial record already gave in this sample, so it does not show that combining records adds information.
