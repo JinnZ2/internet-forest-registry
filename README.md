@@ -28,3 +28,10 @@ This repo is for a faceted registry of Internet and infrastructure pieces. Each 
 ## What this repo does not yet establish
 
 It does not establish that any proposal here is valid. It also does not show that forest roles help people understand networks better than plain engineering labels would. The PR-1 implementation check has been run (it checks the simulator, not the claim). No pre-registered hypothesis has been assessed.
+
+
+<!-- independent-audit-project-v0.1 -->
+## Independent audit project
+
+Note 2026-12-01: This repository is linked to the [Independent Code Audit, Anchor Resilience and Historical Precedence Protocol v0.1](https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md) — **PROPOSED**. See the [oldest-first progress list](https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md) and [this repository’s current state](audit/PROJECT_STATUS.json). Publication is not audit completion or independent verification; original artifacts and registered baseline history remain intact.
+<!-- /independent-audit-project-v0.1 -->
