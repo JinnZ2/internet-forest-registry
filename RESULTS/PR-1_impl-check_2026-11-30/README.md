@@ -71,3 +71,7 @@ No vestigial rule (R-traffic, R-example, R-full) has been run.
 - That flow export behaves like this model. See PR-1, "What a result does not establish".
 - Anything about H1.1, H1.2, or PR-2's rules.
 - That sub-check A would catch a small error in how windows or disturbances are placed.
+
+## Dated note, 2026-11-30: UNRESOLVED cell resolved
+
+The exploratory section above recorded quarterly / N = 1 / W = 90 as UNRESOLVED. It is now **RESOLVED: excess not reproduced**. That cell was rerun on 1,000 fresh seeds (1000–1999) under `PREREG/amendments/PR-1_C1_2026-11-30.md`, filed before the run. The result was 62,715 detected out of 100,000, against 62,805.6 expected, z = −0.59. None of the other 44 Poisson cells reached the corrected threshold, including yearly / 100 / 7 (z = −0.94). The k1 control was caught. Details are in `RESULTS/PR-1_C1_2026-11-30/`. The text above is left as written.
