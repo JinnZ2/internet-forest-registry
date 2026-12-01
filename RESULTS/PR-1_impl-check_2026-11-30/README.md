@@ -75,3 +75,7 @@ No vestigial rule (R-traffic, R-example, R-full) has been run.
 ## Dated note, 2026-11-30: UNRESOLVED cell resolved
 
 The exploratory section above recorded quarterly / N = 1 / W = 90 as UNRESOLVED. It is now **RESOLVED: excess not reproduced**. That cell was rerun on 1,000 fresh seeds (1000–1999) under `PREREG/amendments/PR-1_C1_2026-11-30.md`, filed before the run. The result was 62,715 detected out of 100,000, against 62,805.6 expected, z = −0.59. None of the other 44 Poisson cells reached the corrected threshold, including yearly / 100 / 7 (z = −0.94). The k1 control was caught. Details are in `RESULTS/PR-1_C1_2026-11-30/`. The text above is left as written.
+
+## Note, 2026-11-30
+
+The hypotheses H1.1 and H1.2 were assessed on these fixtures afterwards; see `RESULTS/PR-1_H_2026-11-30/README.md`. That assessment was not blind to the counts reported here.
